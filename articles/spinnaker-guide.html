@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spinnaker Boutique: Buying Winter Clothes in the Right Order | DailyPicks</title>
+    <meta name="description" content="A multibrand winter wardrobe works when you buy outer layer first, knitwear second, shoes last, and Prada, Moncler and Cucinelli pieces sort that way.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: October 20, 2026 | Category: Luxury Fashion</div>
+    <h1>Spinnaker Boutique: Buying Winter Clothes in the Right Order</h1>
+    <div class="article-body">
+        <p>Most winter wardrobes fail on sequencing rather than on taste. People buy the knit they liked in the photograph, then discover no coat fits over it; or they buy the boots first and end up with a coat that stops at the wrong height. A multibrand shop makes this worse, because everything is equally available and the grid gives no hint about what to buy first. The order that works is outer layer, then knitwear, then shoes — and the prices on this page are a good argument for following it.</p>
+        <h2>One Order: Outer, Knit, Shoe</h2>
+        <p>The coat decides the silhouette of everything underneath it, and it is the piece with the least flexibility — a coat is either long enough for the trousers you own or it is not. Knitwear is the layer that handles temperature, so it is the one you can own three of and rotate. Shoes set how far you can walk in the weather you actually have, which is why they come last rather than first.</p>
+        <table>
+            <thead><tr><th>Layer</th><th>Piece on the page</th><th>Listed price</th><th>What it decides</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Outer</td><td>Prada Coat</td><td>€ 4.100</td><td>The line of the whole outfit</td></tr>
+            <tr>
+            <td>Outer, heavy</td><td>Brunello Cucinelli Handcrafted Coat</td><td>€ 7.450</td><td>The coldest four weeks</td></tr>
+            <tr>
+            <td>Outer, shearling</td><td>Ermanno Scervino Shearling Coat</td><td>€ 4.900</td><td>Warmth without a padded look</td></tr>
+            <tr>
+            <td>Outer, belted</td><td>Brunello Cucinelli Shearling Coat Whit Belt</td><td>€ 1.550</td><td>Shape at the waist</td></tr>
+            <tr>
+            <td>Technical outer</td><td>Moncler Grenoble `Bessin` Bomber Jacket</td><td>€ 290</td><td>The weeks either side of winter</td></tr>
+            <tr>
+            <td>Knit, base</td><td>Moncler Grenoble Crew Neck</td><td>€ 2.500</td><td>The layer that touches skin</td></tr>
+            <tr>
+            <td>Knit, statement</td><td>Brunello Cucinelli Cashmere Turtle-Neck Sweater</td><td>€ 13.000</td><td>The piece seen at the collar</td></tr>
+            <tr>
+            <td>Head</td><td>Moncler Grenoble Hats</td><td>€ 2.400</td><td>Proportion at the top</td></tr>
+            <tr>
+            <td>Shoe, weather</td><td>Ugg Classic Tread Fluffed Boots</td><td>€ 790</td><td>Slush and distance</td></tr>
+            <tr>
+            <td>Shoe, clean</td><td>Brunello Cucinelli Sneakers</td><td>€ 9.500</td><td>Dry days and indoors</td></tr>
+            <tr>
+            <td>Tailoring</td><td>Prada Gabardine Skirt</td><td>€ 4.900</td><td>Under a long coat</td></tr>
+            <tr>
+            <td>Occasion</td><td>Prada Dress</td><td>€ 4.900</td><td>The evening layer</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/8dd6rJGkQw22NSjWu7oVbbtJD5Fss9UqSNcktbivFIJQ7EeAsMTkF0aMxo0Oi2IY0UY4MvbTrMn88b_aRda2_bLUISEooCotm443ht21xNhg_c_c?url=https%3A%2F%2Fwww.spinnakerboutique.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Spinnaker Boutique</a>.</p>
+        <h2>Start With the Coat, Because It Sets the Budget</h2>
+        <p>Three coats carry the outer layer here, and they are three different decisions rather than three price points. The <strong>Prada Coat</strong> at <strong>€ 4.100</strong> is the everyday option — the one to choose if you will wear it four days out of five and need it to look correct over a skirt as well as over trousers. The <strong>Brunello Cucinelli Handcrafted Coat</strong> at <strong>€ 7.450</strong> is the cold-weather coat, the piece you buy when the walk to the station is the worst part of the day. And the <strong>Brunello Cucinelli Shearling Coat Whit Belt</strong> at <strong>€ 1.550</strong> is the shape-led choice: the belt does the work a tailored waist would do, which matters if the rest of your winter wardrobe is straight and loose.</p>
+        <p>The <strong>Ermanno Scervino Shearling Coat</strong> at <strong>€ 4.900</strong> sits between the last two — shearling warmth in a cut that is not technical. The honest way to choose between them is to count the days: the coat you reach for most should be the one you spend on. Buying the expensive coat for the rare weather is the most common winter mistake.</p>
+        <h2>Then the Knit, Which Does the Temperature Work</h2>
+        <p>Knitwear is where a winter wardrobe becomes adjustable. The <strong>Moncler Grenoble Crew Neck</strong> at <strong>€ 2.500</strong> is the base layer — the crew neck that sits under a coat without showing at the collar, and the one you will wear most. The <strong>Brunello Cucinelli Cashmere Turtle-Neck Sweater</strong> at <strong>€ 13.000</strong> is the opposite end: the collar is the point, so it is the piece you wear when the coat is open or off. Between them is the whole temperature range, and that is why knitwear is the category to buy second rather than last.</p>
+        <p>One rule here matters more than the price: fit the knit to the coat, not to the mirror. A turtleneck that bunches at the neck under a structured coat will make the coat look a size small, and a thick crew neck under a slim shearling will stop the front from closing. Try the knit with the coat you already own, and if you are buying both in one order, size the knit snug and the coat to the knit.</p>
+        <h2>Shoes Last, and They Decide the Day</h2>
+        <p>The <strong>Ugg Classic Tread Fluffed Boots</strong> at <strong>€ 790</strong> are the weather answer — the pair for slush, for standing outside, for the days a leather sole would be ruined by the pavement. The <strong>Brunello Cucinelli Sneakers</strong> at <strong>€ 9.500</strong> are the dry-day answer, and they are the clearest illustration of the point this page makes: the price order is not the usefulness order. A pair of sneakers that costs more than the coat is a choice about how you want to look on the days it is not raining, not a better winter shoe.</p>
+        <p>The practical sequence is one pair of weather boots, then one pair that works indoors, then anything decorative. Boots bought before the coat tend to be the wrong height — a mid-calf boot under a knee-length coat leaves a gap that no amount of layering fixes.</p>
+        <blockquote><p>A winter wardrobe is three decisions, not twelve. The coat sets the line, the knit sets the temperature, the shoes set the distance — and everything else on the page is either one of those three or an accessory to them.</p></blockquote>
+        <h2>What Deserves the Money</h2>
+        <ul>
+            <li>The coat you will wear four days a week — that is where the budget should sit, not on the coat for two weeks a year.</li>
+            <li>One knit that fits under that coat without bunching, bought in a size that survives a shirt underneath.</li>
+            <li>Weather boots with a real tread, before any shoe that only works on dry pavement.</li>
+            <li>A belt, a hat or a scarf only after the three layers are settled; accessories cannot fix a gap in the sequence.</li>
+            <li>Nothing in a second colourway until the first version has been worn for a winter.</li>
+        </ul>
+        <h2>Sizing, and the Check Before You Pay</h2>
+        <p>Multibrand listings make sizing the risky part, because the size printed on the label is a house size rather than a measurement. Read the size chart on each product page and compare it with a coat you already own, measured flat from armpit to armpit and from shoulder to hem. Shearling and padded pieces need room for a knit underneath, so size those to the layer, while the gabardine skirt and the Prada dress should be sized to the body. If a listing shows only one size in stock, treat that as a signal rather than a bargain: the piece you cannot try in two sizes is the piece most likely to go back.</p>
+        <h2>Where the Skirt and Dress Fit</h2>
+        <p>The <strong>Prada Gabardine Skirt</strong> and the <strong>Prada Dress</strong>, both <strong>€ 4.900</strong>, are the tailoring end, and both belong after the coat rather than before it, because each is chosen by length against the outer layer. A skirt that stops above the coat hem reads as a deliberate proportion; one that stops a few centimetres below it reads as an accident. Note the hem of the coat you buy, then buy the skirt to that line — and keep the dress for the evenings when the coat comes off.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/8dd6rJGkQw22NSjWu7oVbbtJD5Fss9UqSNcktbivFIJQ7EeAsMTkF0aMxo0Oi2IY0UY4MvbTrMn88b_aRda2_bLUISEooCotm443ht21xNhg_c_c?url=https%3A%2F%2Fwww.spinnakerboutique.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Spinnaker</a></p>
+        </div>
+        <p>Pieces and prices above were taken from the Spinnaker Boutique listing, which prices in euros. Stock moves quickly at a multibrand shop and the same reference can return at a different price in a later season, so confirm the figure and the size chart on the product page before ordering.</p>
+        <p style="font-size:13px;color:#888;">Spinnaker Boutique 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/8dd6rJGkQw22NSjWu7oVbbtJD5Fss9UqSNcktbivFIJQ7EeAsMTkF0aMxo0Oi2IY0UY4MvbTrMn88b_aRda2_bLUISEooCotm443ht21xNhg_c_c?url=https%3A%2F%2Fwww.spinnakerboutique.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

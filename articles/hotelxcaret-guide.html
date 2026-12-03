@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoteles Xcaret: cuál elegir según tu viaje | DailyPicks</title>
+    <meta name="description" content="Hotel Xcaret México, Arte o La Casa de la Playa: qué cambia en cada uno, qué incluye All-Fun Inclusive y cómo elegir sin pagar por lo que no vas a usar.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: August 1, 2026 | Category: Travel</div>
+    <h1>Hoteles Xcaret: cuál elegir según tu viaje</h1>
+    <div class="article-body">
+        <p>Elegir hotel en la Riviera Maya suele empezar por el precio y terminar por el buffet. En Hoteles Xcaret la decisión es distinta: los tres alojamientos — Hotel Xcaret México, Hotel Xcaret Arte y La Casa de la Playa — comparten el mismo concepto All-Fun Inclusive™, pero cambian el público, el tamaño y el tipo de día que vas a tener. Antes de mirar tarifas conviene entender qué se compra en cada uno, porque los parques incluidos son los mismos y la diferencia está en todo lo demás.</p>
+        <h2>Qué incluye All-Fun Inclusive™, sin adornos</h2>
+        <p>El concepto añade a un todo incluido convencional el acceso ilimitado a los parques de Grupo Xcaret — Xcaret, Xel-Há, Xplor, Xplor Fuego, Xenses, Xoxi y Xenotes — además de los ferris de Xcaret Xailing entre Cancún e Isla Mujeres y entre Playa del Carmen y Cozumel, con transporte de ida y vuelta a los parques y al aeropuerto. Se suma la oferta del Culinary Group, con chefs mexicanos e internacionales. La letra pequeña que importa: el concepto tiene detalles distintos en cada hotel y según la categoría de suite que reserves.</p>
+        <h2>Los tres hoteles, comparados</h2>
+        <table>
+            <thead><tr><th>Hotel</th><th>Para quién</th><th>Qué lo distingue</th><th>Tamaño</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Hotel Xcaret México</td><td>Familias y grupos</td><td>Hasta 20 restaurantes, instalaciones nuevas, premio Five Diamond de AAA</td><td>Suites de diseño contemporáneo</td></tr>
+            <tr>
+            <td>Hotel Xcaret Arte</td><td>Adultos y adolescentes desde 16 años</td><td>Homenaje a artistas mexicanos, artesanía de talento local</td><td>900 suites</td></tr>
+            <tr>
+            <td>La Casa de la Playa</td><td>Solo adultos, viaje en pareja</td><td>Hotel boutique, servicio íntimo, diseño ecointegrador</td><td>63 suites frente al Caribe</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/c084Dwx4t9RvrIilwTSSPMhy0zZ4TCDm_aacNtL_brkENLsWHDhPFGPlyL2G6Ra4cCRVcCcxdxKHbfo2cOgin6EuxJnT2kKvZSXDSj6MWVGQ_c_c?url=https%3A%2F%2Fwww.hotelxcaret.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hotelxcaret</a>.</p>
+        <p>La tabla ordena la decisión en treinta segundos: si viajas con niños, el primero; si viajas con adolescentes o en pareja y te interesa el arte y el diseño, el segundo; si buscas silencio y pocas habitaciones, el tercero. Ninguna de las tres respuestas depende del precio, y esa es justamente la idea.</p>
+        <h2>Hotel Xcaret México: el de la familia</h2>
+        <p>Es el más grande de los tres y el que más cambia: la página anuncia instalaciones nuevas, más restaurantes, más bares y más entretenimiento para toda la familia, hasta 20 restaurantes. Si el viaje incluye niños pequeños, este es el punto de partida, y hay una promoción concreta de menores que se alojan gratis que conviene revisar antes de comparar precios, porque mueve la cuenta más que cualquier descuento puntual. La categoría de suite decide cuánto del hotel usas: no es lo mismo una suite estándar que una con acceso a las Casas.</p>
+        <h2>Hotel Xcaret Arte: adultos, con matiz</h2>
+        <p>Arte se presenta como homenaje a los mejores artistas de México en un formato solo para adultos que, sin embargo, admite adolescentes desde los 16 años. Ese matiz es la diferencia práctica con La Casa de la Playa: puedes viajar con un hijo adolescente y seguir en un hotel de ambiente adulto. Las 900 suites están diseñadas en estilo mexicano contemporáneo con artesanía de talento local, y el conjunto se entiende mejor como una galería habitable que como un resort de playa al uso.</p>
+        <h2>La Casa de la Playa: 63 suites y otra lógica</h2>
+        <p>Sesenta y tres suites frente al Caribe cambian la experiencia entera: menos colas, menos restaurantes, más atención por huésped. Es un hotel boutique solo para adultos, con diseño ecointegrador y amenidades premium, pensado para quien ya conoce los parques y quiere que el hotel sea el destino y no la base de operaciones. Si tu plan es pasar cinco días entre Xcaret y Xenotes, este no es el hotel; si el plan es no hacer nada con interrupciones, sí lo es.</p>
+        <h2>Las Casas: Casa Fuego y Casa de los Artistas</h2>
+        <p>Dentro de los dos hoteles grandes hay espacios con personalidad propia. Casa Fuego, en Hotel Xcaret México, destaca por su ubicación frente al mar, dos piscinas privadas, la cúpula translúcida y un restaurante de autor. Casa de los Artistas, en Arte, suma taller de pintura, biblioteca, piscina privada con vista al mar y acceso a Kibi Kibi. Aviso útil: la asignación de Casa se gestiona por categoría de suite y se confirma a la llegada, salvo en las suites de Casa Fuego y Casa de los Artistas, que se reservan como tales.</p>
+        <h2>Cómo decidir en cuatro preguntas</h2>
+        <ul>
+            <li>¿Viajas con niños? Hotel Xcaret México, y revisa la promoción de menores antes de comparar tarifas.</li>
+            <li>¿Viajas con adolescentes de 16 años o más? Hotel Xcaret Arte es la única opción adulta que los admite.</li>
+            <li>¿El hotel es el plan? La Casa de la Playa, con 63 suites y servicio boutique.</li>
+            <li>¿Quieres una Casa concreta? Resérvala como categoría; si no, se asigna a la llegada.</li>
+        </ul>
+        <h2>Qué no elegir</h2>
+        <p>No elijas Arte si el viaje incluye niños pequeños: el formato es solo para adultos. No elijas La Casa de la Playa si piensas pasar el día entero fuera, porque estarás pagando un hotel que apenas vas a usar. Y no reserves una categoría superior esperando que eso decida la Casa, porque la asignación se confirma al llegar. Tampoco bases la elección en el número de restaurantes si vas a comer en los parques la mitad de los días.</p>
+        <blockquote><p>En los tres hoteles los parques son los mismos. Lo que cambia es la habitación a la que vuelves.</p></blockquote>
+        <h2>Resumen</h2>
+        <p>Los parques, los ferris y el transporte ya están en los tres hoteles; lo que compras al elegir uno es el público, el tamaño y el ritmo del día. Familia, Arte o boutique: decide eso primero y las tarifas se vuelven una comparación entre tres cosas parecidas, en lugar de tres cosas distintas. La sostenibilidad, con el sello EarthCheck y los programas de conservación, es el mismo argumento en los tres y no ayuda a elegir.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/c084Dwx4t9RvrIilwTSSPMhy0zZ4TCDm_aacNtL_brkENLsWHDhPFGPlyL2G6Ra4cCRVcCcxdxKHbfo2cOgin6EuxJnT2kKvZSXDSj6MWVGQ_c_c?url=https%3A%2F%2Fwww.hotelxcaret.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Ver Hoteles Xcaret</a></p>
+        </div>
+        <p>Los nombres de hoteles, colecciones y promociones citados son los que aparecían en la web en el momento de escribir; la disponibilidad de Casas y las ofertas exclusivas cambian por temporada, así que confirma las condiciones al reservar.</p>
+        <p style="font-size:13px;color:#888;">Hotelxcaret 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/c084Dwx4t9RvrIilwTSSPMhy0zZ4TCDm_aacNtL_brkENLsWHDhPFGPlyL2G6Ra4cCRVcCcxdxKHbfo2cOgin6EuxJnT2kKvZSXDSj6MWVGQ_c_c?url=https%3A%2F%2Fwww.hotelxcaret.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

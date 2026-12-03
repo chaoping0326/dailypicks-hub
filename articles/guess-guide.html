@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess gifting: choose the piece, not the whole look | DailyPicks</title>
+    <meta name="description" content="Dresses, denim, bags and small gifts from Guess: which categories survive as presents, which need a size you cannot guess, and how the 10% welcome offer works.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: June 26, 2026 | Category: Lifestyle</div>
+    <h1>Guess gifting: choose the piece, not the whole look</h1>
+    <div class="article-body">
+        <p>A fashion gift fails in a way that has nothing to do with taste: it fails on fit. The recipient likes the colour, the label is right, and the thing still ends up in the back of the wardrobe because it pulls across the shoulder or the waist sits an inch too low. Guess solves part of that problem by selling across a wide spread of categories, from dresses and denim to bags, jewellery and shoes, which means the smart move is not to buy a whole outfit but to choose the category where fit matters least. That single decision prevents most disappointing gifts.</p>
+        <h2>Start with the person, then the gift guide</h2>
+        <p>The site arranges its gifting around three audiences — women, men and kids — and around a set of edits with names like the Gift Guide, Iconic Bags Gifts and Small Gifts. Those edits are merchandising, not advice: they group things the store wants to sell together, which is useful for browsing and useless for deciding. Before opening them, answer two questions about the recipient: what do they already own too much of, and what would they never buy for themselves? A person with ten black dresses does not need an eleventh; a person who never spends on accessories will use a good bag every week.</p>
+        <h2>Dresses and jumpsuits: the size problem</h2>
+        <p>A dress is the highest-risk gift in the catalogue, because a single measurement decides whether it works. Jumpsuits are worse: the torso length has to match, and there is no hem to adjust. If you know the size, a dress is also the most impressive gift, because it arrives as a complete answer rather than as an ingredient. If you do not know the size, do not guess from a photo — choose a different category. Asking is allowed: a gift that arrives in the right size is not a smaller surprise. The page's “Home is where the dress is” edit is a good place to find the shape the brand is pushing this season, but the product page is where the measurements are.</p>
+        <h2>Knitwear, coats and the layering test</h2>
+        <p>Knitwear and outerwear are more forgiving than a dress and more useful in a winter gift. A knit stretches, a coat sits over whatever is underneath, and both are worn for months rather than for one evening. The test is layering: will the knit work over a shirt, and will the coat close over the knit? The page's “Double the Softness” selection points at the soft, tactile side of the range, which is exactly what makes a knit a good present — it is pleasant before it is practical. A coat is the bigger spend, so it is the piece to buy only when you know the size.</p>
+        <h2>Bags, jewellery and small gifts: the low-risk tier</h2>
+        <p>This is where a gift can be both safe and good. A bag does not need a size, only a decision about use: an evening shape, a work tote, or something in between. Jewellery has the same advantage and a different risk — taste is personal, so keep it simple unless you know the wearer's habits. The site groups these under Iconic Bags Gifts and Small Gifts, and that grouping is genuinely helpful, because it puts the low-risk options in one place. If you are buying for someone you do not know well, start here rather than with clothing.</p>
+        <h2>Denim is the hardest gift to get right</h2>
+        <table>
+            <thead><tr><th>Category</th><th>Gift potential</th><th>Main risk</th><th>How to reduce it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Dresses & jumpsuits</td><td>High impact, complete gift</td><td>One measurement decides everything</td><td>Buy only with a known size</td></tr>
+            <tr>
+            <td>Knitwear</td><td>Useful, worn for months</td><td>Length and sleeve fit</td><td>Choose a relaxed shape</td></tr>
+            <tr>
+            <td>Coats & jackets</td><td>Big, memorable gift</td><td>Cost and fit together</td><td>Know the size before you spend</td></tr>
+            <tr>
+            <td>Bags</td><td>Safe and practical</td><td>Style rather than size</td><td>Pick a neutral shape</td></tr>
+            <tr>
+            <td>Jewellery</td><td>Small, personal</td><td>Taste is subjective</td><td>Keep it simple</td></tr>
+            <tr>
+            <td>Denim</td><td>Everyday wear</td><td>Waist, rise and length</td><td>Avoid unless you know the fit</td></tr>
+            <tr>
+            <td>Shoes</td><td>Strong gift if right</td><td>Size and width</td><td>Check the return window first</td></tr>
+            <tr>
+            <td>Small gifts</td><td>Easy add-on</td><td>Can feel like filler</td><td>Pair it with something useful</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/4d6eqT_bh6YEIbszhQZge1kJPke1ky8lQ20V5xHzlBNMwijmslnp52jXvqKCqD7XGApzY5lei9WFWJ_aYKnDms3qlGCsxnQrJ7xCt3XIrhIg_c_c?url=https%3A%2F%2Fguess.com" target="_blank" rel="sponsored nofollow noopener">Shop Guess</a>.</p>
+        <p>Denim deserves its own warning. Waist, rise, length and stretch all vary between models, and a pair that fits one person can be unwearable on another with the same nominal size. If you are buying jeans as a gift, buy for someone whose existing pair you can read the label of, and check the return conditions before ordering. A practical shortcut: measure a pair they already wear — waistband flat, inside leg from crotch to hem — and compare those numbers with the size chart, not with the label.</p>
+        <h2>The 10% welcome offer, used properly</h2>
+        <p>The site offers 10% off a first order to people who sign up for the newsletter, and suggests creating an account for what it calls exclusive benefits. The offer is real and simple, but it creates a trap: a discount on a first order is a reason to buy something you were already going to buy, not a reason to buy two things to use it twice. Sign up before you fill the basket, apply the code at checkout, and check whether the items you chose are excluded. If the discount does not apply, the basket is still the same basket.</p>
+        <h2>Four things to skip</h2>
+        <ul>
+            <li>Clothing in a size you are guessing from a photograph.</li>
+            <li>A whole outfit bought as one gift: if one piece misses, the gift misses.</li>
+            <li>Jewellery in a very specific style for someone whose taste you have not seen.</li>
+            <li>A second item added only to reach a discount threshold.</li>
+        </ul>
+        <blockquote><p>The best clothing gift is not the one that looks best in the box. It is the one that still fits in February.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/4d6eqT_bh6YEIbszhQZge1kJPke1ky8lQ20V5xHzlBNMwijmslnp52jXvqKCqD7XGApzY5lei9WFWJ_aYKnDms3qlGCsxnQrJ7xCt3XIrhIg_c_c?url=https%3A%2F%2Fguess.com" target="_blank" rel="sponsored nofollow noopener">Shop the Guess gift guide</a></p>
+        </div>
+        <p>Buy the category first, the size second, the style third — and let the discount come last. If the answer to “will it fit?” is unclear, the bag is still the strongest safe gift. Prices, sizes and availability are shown on each product page and change with the season, so confirm the details at checkout rather than relying on a saved link.</p>
+        <p style="font-size:13px;color:#888;">Guess 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/4d6eqT_bh6YEIbszhQZge1kJPke1ky8lQ20V5xHzlBNMwijmslnp52jXvqKCqD7XGApzY5lei9WFWJ_aYKnDms3qlGCsxnQrJ7xCt3XIrhIg_c_c?url=https%3A%2F%2Fguess.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

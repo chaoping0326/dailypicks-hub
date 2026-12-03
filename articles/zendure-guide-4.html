@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zendure thuisbatterij kiezen: eerst je verbruik, dan je budget | DailyPicks</title>
+    <meta name="description" content="Een thuisaccu kiezen bij de officiële Zendure Store: capaciteit afwegen tegen verbruik, de configuraties van 729 tot 1.458 euro en de garantie van 30 dagen.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: November 20, 2025 | Category: Lifestyle</div>
+    <h1>Zendure thuisbatterij kiezen: eerst je verbruik, dan je budget</h1>
+    <div class="article-body">
+        <p>Een thuisaccu is geen apparaat dat je op gevoel koopt, en toch gebeurt dat vaak: de pagina toont een paar configuraties met een prijs en een capaciteit, en de grootste krijgt de meeste aandacht. Bij Zendure staat het populairste aanbod bovenaan als een alles-in-één energiemanagementsysteem voor thuis, wat de indruk geeft dat één product alle huishoudens past. Dat is niet zo. De keuze hangt af van drie dingen die je zelf kunt opzoeken — jaarverbruik, zonnepanelen of niet, en het moment waarop je stroom gebruikt — en pas daarna van het bedrag.</p>
+        <h2>Begin bij je verbruik, niet bij de capaciteit</h2>
+        <p>Zoek je jaarafrekening op en kijk naar twee getallen: hoeveel kWh je per jaar verbruikt en hoeveel daarvan in de avond valt. Een accu verschuift stroom van overdag naar de avond; hij maakt geen stroom. Als je verbruik vooral 's ochtends en 's avonds piekt en je hebt zonnepanelen, dan levert elke kWh opslag iets op. Heb je geen panelen, dan laadt de accu uit het net en is het voordeel afhankelijk van het verschil tussen dag- en nachttarief. Zonder dat verschil is een grote accu een dure vorm van zekerheid, geen besparing.</p>
+        <h2>De configuraties die de pagina vooraan zet</h2>
+        <p>Drie configuraties krijgen op de homepage een eigen kaart met een bedrag: 729 euro, 1.209 euro en 1.458 euro. Het zijn geen drie maten van hetzelfde product, maar drie verschillende uitgangspunten — een compacte opstelling, een middenconfiguratie en een grotere set. De rest van het assortiment loopt door tot 2.899 euro, en dat verschil van bijna 2.200 euro tussen de kleinste en de grootste configuratie is de reden om eerst te rekenen en daarna te kiezen. Kijk op de productpagina welke capaciteit bij welk bedrag hoort voordat je de bedragen met elkaar vergelijkt.</p>
+        <table>
+            <thead><tr><th>Configuratie</th><th>Prijs op de pagina</th><th>Voor wie</th><th>Waar hij tekortschiet</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Compacte set</td><td>vanaf 729 euro</td><td>Klein verbruik, eerste opstelling</td><td>Weinig reserve bij een donkere week</td></tr>
+            <tr>
+            <td>Middenconfiguratie</td><td>1.209 euro</td><td>Huis met panelen en avondverbruik</td><td>Krap bij warmtepomp of koken op inductie</td></tr>
+            <tr>
+            <td>Grotere set</td><td>1.458 euro</td><td>Hoger verbruik en meer apparaten</td><td>Terugverdientijd wordt langer</td></tr>
+            <tr>
+            <td>Uitbreidbare opstelling</td><td>tot 2.899 euro</td><td>Grootverbruik of latere uitbreiding</td><td>Je betaalt nu voor capaciteit die je later pas gebruikt</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/3e9dTf315QQhTpNp2efcWJIRtUT9KOJgRyhLmYb6JbpnZ6taVvIj7Q8z2KFzFcq2pIIgIczk44BYW2Ti2R67fCOYdLVRPuUcUUfMIOrV0w_c_c?url=https%3A%2F%2Fwww.zendure.nl%2F" target="_blank" rel="sponsored nofollow noopener">Shop Zendure</a>.</p>
+        <p>De laatste kolom is de enige die over geld gaat. Een configuratie die te klein is, kost je twee keer: één keer bij aankoop en één keer bij de uitbreiding.</p>
+        <h2>Waarom een alles-in-één systeem anders rekent</h2>
+        <p>De PowerHub-aanpak zet opslag, omvormer en aansturing in één systeem. Dat heeft een praktisch voordeel dat op de pagina terecht centraal staat: je hoeft geen losse onderdelen op elkaar af te stemmen en je ziet je verbruik op één plek. Het nadeel is even praktisch: je zit vast aan de fabrikant voor uitbreiding, en de vraag wordt niet meer "welke accu" maar "welk platform". Vergelijk daarom niet alleen kWh en euro, maar ook hoeveel jaar je verwacht te blijven en of je later nog wilt uitbreiden. Wie binnen drie jaar verhuist, koopt beter een kleinere set dan een systeem dat hij niet meeneemt.</p>
+        <h2>De officiële store: garantie en 30 dagen</h2>
+        <p>Op de pagina staat een apart blok waarom je bij de officiële Zendure Store koopt, met officiële garantie en een terugbetaalgarantie van 30 dagen. Dat is precies het soort voorwaarden dat je bij een derde partij niet krijgt, en het is de reden om de bestelling daar te plaatsen in plaats van bij een marktplaats. Lees wel hoe de 30 dagen lopen: vanaf levering of vanaf bestelling, en of het product in de originele verpakking moet terug. Bij zware apparatuur zijn de retourkosten het bedrag dat de garantie in de praktijk bepaalt.</p>
+        <ul>
+            <li>Zoek je jaarverbruik en je avondverbruik op voordat je een capaciteit kiest.</li>
+            <li>Vergelijk de configuratiedetails op de productpagina, niet de drie bedragen op de homepage.</li>
+            <li>Reken de terugverdientijd door met je eigen tarief, niet met een voorbeeld op de site.</li>
+            <li>Vraag na wie de installatie doet en wat er nodig is voordat je bestelt, want dat bepaalt de totale kosten.</li>
+            <li>Controleer de voorwaarden van de 30 dagen en de garantie, inclusief wie de retourkosten draagt.</li>
+        </ul>
+        <h2>Installatie en aansluiting: het deel dat niet op de foto staat</h2>
+        <p>Een accu die niet goed is aangesloten levert minder op dan de folder belooft. Vraag daarom voor de bestelling door wie het systeem wordt geplaatst, of je meterkast het aankan en of er een aparte groep nodig is. Bij een alles-in-één systeem hoort ook de vraag hoe de aansturing je verbruik meet — via een slimme meter, een meetklem of een eigen module. Zonder die meting werkt de verschuiving niet, en dan betaal je voor capaciteit die blijft staan. Dit zijn vragen voor de klantenservice, niet voor de site, en ze kosten tien minuten.</p>
+        <h2>Wat je op de pagina niet ziet</h2>
+        <p>De homepage toont aanbevelingen, klantervaringen en blogberichten, en die zijn nuttig om te zien wat het systeem in de praktijk doet, maar ze zeggen niets over jouw situatie. Er staat ook een veld voor een kortingscode, en dat is een kleine valkuil: een code invullen nadat je een configuratie hebt gekozen, kan betekenen dat je een andere set krijgt dan je dacht. Vul een code pas in als je zeker weet dat hij voor dat artikel geldt, en controleer daarna of het bedrag en de capaciteit nog kloppen.</p>
+        <blockquote><p>Een accu maakt geen stroom, hij verplaatst hem — en alleen dat verplaatsen kun je uitrekenen.</p></blockquote>
+        <h2>Wat je overslaat</h2>
+        <p>Sla de grootste configuratie over als je nog geen jaarverbruik hebt opgezocht. Sla uitbreiding over als je binnen drie jaar verhuist. Sla een set over zonder te weten wie hem aansluit. En sla de kortingscode over tot je zeker weet dat je de juiste capaciteit hebt gekozen: een procent korting weegt niet op tegen een verkeerde maat.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/3e9dTf315QQhTpNp2efcWJIRtUT9KOJgRyhLmYb6JbpnZ6taVvIj7Q8z2KFzFcq2pIIgIczk44BYW2Ti2R67fCOYdLVRPuUcUUfMIOrV0w_c_c?url=https%3A%2F%2Fwww.zendure.nl%2F" target="_blank" rel="sponsored nofollow noopener">Bekijk de Zendure Store</a></p>
+        </div>
+        <p>Prijzen en configuraties veranderen per actie, dus controleer het bedrag en de capaciteit op de productpagina voor je bestelt; de rekensom met je eigen verbruik blijft hetzelfde.</p>
+        <p style="font-size:13px;color:#888;">Zendure 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/3e9dTf315QQhTpNp2efcWJIRtUT9KOJgRyhLmYb6JbpnZ6taVvIj7Q8z2KFzFcq2pIIgIczk44BYW2Ti2R67fCOYdLVRPuUcUUfMIOrV0w_c_c?url=https%3A%2F%2Fwww.zendure.nl%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEVIN.MURPHY Australia: Build a Routine That Fits Your Hair | DailyPicks</title>
+    <meta name="description" content="How to shop KEVIN.MURPHY by benefit, where FLAWLESS fits, what the holiday sets actually save, and the two products worth starting with.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: July 16, 2026 | Category: Beauty</div>
+    <h1>KEVIN.MURPHY Australia: Build a Routine That Fits Your Hair</h1>
+    <div class="article-body">
+        <p>Most haircare ranges are organised by product type — shampoo here, conditioner there — and that is why so many people buy the wrong one. KEVIN.MURPHY organises its range by benefit instead: <strong>HYDRATE, VOLUME, SMOOTH, THICKENING, DETOX, REPAIR, STYLE/CONTROL</strong> and <strong>EVERLASTING.COLOUR</strong>. Shop the benefit, not the bottle, and the routine assembles itself.</p>
+        <h2>Read the naming before you read the price</h2>
+        <p>The names are literal once you know the pattern. A wash cleanses, a rinse conditions, and the benefit prefix does the describing: <strong>HYDRATE-ME.WASH</strong> for dry hair, <strong>SMOOTH.AGAIN</strong> for frizz, <strong>MAXI.WASH</strong> for detox, <strong>UN.TANGLED</strong> for knot-prone lengths, <strong>YOUNG.AGAIN</strong> for ageing or thinning hair, <strong>GIMME.GLOSS</strong> for shine. Products from the same benefit family are designed to sit together, which is why mixing three families at once is the most common way to end up with hair that feels either stripped or weighed down.</p>
+        <p>On the Australian site, single products sit roughly between <strong>$35 and $53</strong>. That range is narrow enough that the decision is never really about money — it is about which benefit you actually have. A $37 wash for the wrong hair type is worse value than a $53 one that solves the problem.</p>
+        <h2>Start with one wash, one rinse, one treatment</h2>
+        <p>Three products are enough to run a full routine: a wash, a rinse from the same benefit family, and one leave-in or treatment. Do not buy four washes at once. Use the trio for a fortnight and you will know whether the family is right, because the difference between HYDRATE and VOLUME shows up in how the hair dries, not in how the bottle looks.</p>
+        <table>
+            <thead><tr><th>Benefit</th><th>Hair it suits</th><th>Where to start</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>HYDRATE</td><td>Dry or coarse hair</td><td>HYDRATE-ME.WASH</td></tr>
+            <tr>
+            <td>VOLUME</td><td>Fine, flat hair</td><td>The volume wash and rinse</td></tr>
+            <tr>
+            <td>SMOOTH</td><td>Frizz and humidity</td><td>SMOOTH.AGAIN wash and rinse</td></tr>
+            <tr>
+            <td>THICKENING</td><td>Thin-feeling lengths</td><td>The thickening range</td></tr>
+            <tr>
+            <td>DETOX</td><td>Build-up and heavy roots</td><td>MAXI.WASH</td></tr>
+            <tr>
+            <td>REPAIR</td><td>Heat, colour or bleach damage</td><td>FLAWLESS, then a repair wash</td></tr>
+            <tr>
+            <td>EVERLASTING.COLOUR</td><td>Coloured hair</td><td>Colour-safe wash and rinse</td></tr>
+            <tr>
+            <td>STYLE/CONTROL</td><td>Hold and finishing</td><td>The styling range</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/f98eQFgm0MONEpZfQ78Iv4AvYJbPb7Pj2z_aEz70lFnNGgj5ClFZtG8eTInAZKI71s9gdLZMVU4OcMtwM1WycB8h58FpbqI45jFeyKwPteA_c_c?url=https%3A%2F%2Fkevinmurphy.com.au%2F" target="_blank" rel="sponsored nofollow noopener">Shop Kevinmurphy</a>.</p>
+        <h2>FLAWLESS is the one product to look at this season</h2>
+        <p><strong>FLAWLESS, 200 ml at $51</strong>, is the new arrival that carries the most weight: a six-in-one bond-building styling lotion, tagged repairing and restoring, and pitched as the shortcut for hair that has to survive a bad day. Six benefits in one bottle is the kind of claim that usually means three, so treat it as a leave-in that also builds bonds rather than as a replacement for your wash and rinse. If your hair is fine, start with a small amount on the mid-lengths and ends only.</p>
+        <p>It helps to know what the brand is actually claiming. KEVIN.MURPHY describes its products as built on the same philosophy as skincare: weightlessly designed, made to deliver performance, strength and longevity, and intended to let you recreate salon and runway looks at home. Read that as a warning about quantity rather than a promise about results — these are formulas that reward using less than you think, which is also why a 200 ml styling product lasts longer than the price suggests.</p>
+        <h2>Holiday sets, and what the tote is worth</h2>
+        <p>The seasonal message here is <em>holiday sets, good hair, good value</em>, and the offer is concrete: buy any holiday set and you get a free KEVIN.MURPHY tote. That makes the sets the rational way to try a benefit family for the first time, because you are getting two or three products at a set price rather than paying for bottles individually. Buy a set for yourself before you buy one as a gift — a set you have used is a far better present recommendation than one you have only read about.</p>
+        <p>That tote is also the reason to buy your sets in one order rather than spreading them across the month. The threshold is per qualifying set, so bundling your gifting into a single checkout is simpler than three separate ones.</p>
+        <h2>Travel sizes, bundles and the quiz</h2>
+        <p>If you are unsure between two families, the <strong>travel sizes</strong> are the cheapest way to test both before committing. <strong>Build Your Own Bundle</strong> is the better route once you know your wash and rinse, because you can pair the full sizes you will use with the travel sizes you want to try. And the <strong>product matchmaker quiz</strong> is genuinely worth two minutes if you are torn: it asks about your hair rather than your preferences, which is the right question.</p>
+        <ul>
+            <li><strong>One family at a time:</strong> a wash and rinse from the same benefit beat a mixed shelf.</li>
+            <li><strong>Test with travel sizes</strong> before buying full size in an unfamiliar family.</li>
+            <li><strong>FLAWLESS is a leave-in</strong>, not a replacement for wash and rinse.</li>
+            <li><strong>Holiday sets</strong> are the best value entry point, and they include the tote.</li>
+            <li><strong>Bundle what you repeat</strong> — buy your known wash and rinse together, not as an experiment.</li>
+            <li><strong>Check the benefit list twice</strong> if your hair is both dry and fine; pick the dominant problem.</li>
+        </ul>
+        <blockquote><p>Buy for the hair you have on a normal Tuesday, not the hair you had in a photograph from three years ago.</p></blockquote>
+        <h2>The parts of the brand that are not products</h2>
+        <p>Two sections deserve a look before you spend. <strong>Explore by Benefit</strong> is the fastest way to find your family without reading forty product pages, and <strong>The Choices We Make</strong> sets out the brand's sustainability position — useful if packaging or formulation ethics are part of why you are buying. The blog is also unusually practical: pieces on layering products, air-drying without frizz, heat protection and overnight care answer questions the product pages do not.</p>
+        <h2>What to skip</h2>
+        <p>Skip the second wash in a family you have not tested. Skip buying a holiday set purely for the tote, because the tote is not the product. Skip styling products until your wash and rinse are right — hold applied to hair that is already dry or already weighed down only makes the problem more visible.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/f98eQFgm0MONEpZfQ78Iv4AvYJbPb7Pj2z_aEz70lFnNGgj5ClFZtG8eTInAZKI71s9gdLZMVU4OcMtwM1WycB8h58FpbqI45jFeyKwPteA_c_c?url=https%3A%2F%2Fkevinmurphy.com.au%2F" target="_blank" rel="sponsored nofollow noopener">Shop KEVIN.MURPHY</a></p>
+        </div>
+        <p>Pick one benefit, buy the wash and rinse, add FLAWLESS if your ends need help, and let a holiday set or a travel size handle the experimenting. That is a routine rather than a collection, and it is the difference between good hair on a good day and good hair most days.</p>
+        <p style="font-size:13px;color:#888;">Kevinmurphy 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/f98eQFgm0MONEpZfQ78Iv4AvYJbPb7Pj2z_aEz70lFnNGgj5ClFZtG8eTInAZKI71s9gdLZMVU4OcMtwM1WycB8h58FpbqI45jFeyKwPteA_c_c?url=https%3A%2F%2Fkevinmurphy.com.au%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

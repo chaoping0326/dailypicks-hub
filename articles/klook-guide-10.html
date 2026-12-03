@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusions and Cancellations: What the Price Leaves Out | DailyPicks</title>
+    <meta name="description" content="Entry, transfers, gratuities and cut-off times: how to read the exclusion and cancellation lines on a booking before paying, and what to do when plans move.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: May 11, 2026 | Category: Travel</div>
+    <h1>Exclusions and Cancellations: What the Price Leaves Out</h1>
+    <div class="article-body">
+        <p>Two lines on a booking page do more damage than the price: the one that lists what is not included, and the one that says when a cancellation stops being possible. Both are written in smaller type than the photograph, and both are usually read after payment rather than before it. Klook's home page opens with "Your world of joy" and two doors — "Things to do" and "Nearby Hotels & Places to Stay" — and behind each door sits the same pair of questions: what does this price leave out, and what happens if I cannot go.</p>
+        <h2>What the price leaves out, and why it comes back</h2>
+        <p>Every listing has inclusions and exclusions, and it is the exclusions that turn a cheap ticket into an average day. Entry is usually the included part. Transport to the site, a meal, a locker, a guide's gratuity, a compulsory shuttle inside a park, a deposit for equipment — those are the lines that reappear as cash at the venue. None of them is hidden; they are written on the listing, one scroll below the button that everyone presses.</p>
+        <table>
+            <thead><tr><th>Line to find</th><th>What it usually means</th><th>What it costs if you miss it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Not included: transport</td><td>Getting to the meeting point is your problem</td><td>A taxi at the last minute</td></tr>
+            <tr>
+            <td>Not included: meals and drinks</td><td>The set menu is extra, often paid on site</td><td>A day budgeted on the ticket price</td></tr>
+            <tr>
+            <td>Not included: gratuities</td><td>Tips are expected, not billed</td><td>Cash you did not withdraw</td></tr>
+            <tr>
+            <td>Deposit or equipment hire</td><td>Refundable or not, stated per listing</td><td>A second payment at the counter</td></tr>
+            <tr>
+            <td>Optional add-on</td><td>A better seat, a photo, an upgrade</td><td>The base product is all you bought</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d303_aSJAXQTB1LYuUTOVylHtGy5tyevse7I_aUjmbC5Y9jmCTA4nfK7JT_adJWkVmIjjM8kdAGm9whWDbrgtTn_aW1xhKsZ1WQDQ1nKE0bLZQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Shop Klook</a>.</p>
+        <h2>The distinction people miss: not included, not permitted</h2>
+        <p>An exclusion is not always about money. Some listings exclude categories of guest, items or behaviour: age limits on a ride, a minimum age for a dive, no outside food, no tripods, no bare feet, no luggage in a locker room. Those rules are also written in the listing, and they are not negotiable at the gate. Booking four adult tickets for a family with a nine-year-old, or arriving with a suitcase for a tour that has nowhere to keep it, is the same mistake in two forms: the product was never the right one.</p>
+        <p>The practical version of this check is short. Read the exclusion block and ask of each line: does this cost me money, or does it stop me entering? The first kind you can budget for. The second kind means you should be looking at a different option, and no amount of careful planning around the edges will fix it.</p>
+        <h2>Cancellation is a window with an edge</h2>
+        <p>Cancellation terms belong to the option, not to the platform. The listing states a cut-off: how many hours before the start a cancellation is accepted, and whether the date can be moved instead. Inside the window the money usually comes back; outside it, the voucher keeps its value and loses its use. Two options on the same page can carry different cut-offs, which is why a flexible option at a slightly higher price is often the cheaper one when a connecting flight is involved.</p>
+        <p>Read the cut-off in the unit the listing uses, then convert it into a local time you will remember. Thirty-six hours before a nine in the morning start is not the same evening as thirty-six hours before an eight in the evening start.</p>
+        <h2>Deposits, no-shows and the line nobody reads</h2>
+        <p>Some products take a deposit rather than the full amount, and the balance is paid on arrival. Others are simply non-refundable once confirmed. A no-show is treated as a cancellation made too late, which means the money is gone even though nothing happened. If the plan is fragile — a ferry, a flight, a child who may be ill — pay for the option whose terms match that fragility rather than the one with the lowest headline price.</p>
+        <p>There is one more line worth finding: what the operator does when they cancel. Weather, minimum numbers and technical problems are the usual reasons, and a listing that states the alternative — a later slot, a different day, a refund — tells you how the day will end if it does not start.</p>
+        <h2>Read the listing in this order</h2>
+        <p>The order matters, because each line changes the value of the one before it.</p>
+        <ul>
+            <li>Inclusions: what the ticket actually gets you into, and for how long.</li>
+            <li>Exclusions: the money lines, counted in cash rather than assumed away.</li>
+            <li>Rules: age, height, dress, luggage and behaviour limits that can stop entry.</li>
+            <li>Cut-off: how many hours before the start a cancellation is accepted.</li>
+            <li>Date change: whether the booking can be moved instead of cancelled.</li>
+            <li>Payment: deposit now or full amount, and what is paid on arrival.</li>
+            <li>Voucher format: phone, print, or exchanged for a paper ticket at a counter.</li>
+        </ul>
+        <h2>The discount banner and the real total</h2>
+        <p>Banners such as "At least 10% off" and the small figures inside listings — a <strong>$5</strong> card, for example — describe a promotion and a fragment of a price, not your total. Add the exclusions you now know about to the option price you selected, and compare that number with the alternative you were considering. A discounted ticket that excludes the transfer is often more expensive than a full-price ticket that includes it.</p>
+        <h2>When the plan is likely to move</h2>
+        <p>If you are booking more than a month ahead, or the trip depends on another booking, assume something will move. In that case the flexible option is not an upsell; it is insurance with a stated price. The same logic applies to the "Nearby Hotels & Places to Stay" tab, where a room rate carries its own cut-off and usually its own city tax, paid on arrival.</p>
+        <blockquote><p>The price on the button is an invitation. The exclusion and cancellation lines are the contract.</p></blockquote>
+        <h2>Three confirmations before you pay</h2>
+        <p>A booking that fits your plan is made of three confirmations: the option includes what you need, the exclusions are affordable once counted, and the cut-off sits later than your last possible change of mind. Answer those three and the rest is routine.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/d303_aSJAXQTB1LYuUTOVylHtGy5tyevse7I_aUjmbC5Y9jmCTA4nfK7JT_adJWkVmIjjM8kdAGm9whWDbrgtTn_aW1xhKsZ1WQDQ1nKE0bLZQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Read Klook listings</a></p>
+        </div>
+        <p>Terms, inclusions and cut-offs are stated per product and per option, and they change with the date, so read the listing for the date you are actually booking. <strong>Two minutes on the exclusion and cancellation lines saves more than the discount you were chasing.</strong></p>
+        <p style="font-size:13px;color:#888;">Klook 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d303_aSJAXQTB1LYuUTOVylHtGy5tyevse7I_aUjmbC5Y9jmCTA4nfK7JT_adJWkVmIjjM8kdAGm9whWDbrgtTn_aW1xhKsZ1WQDQ1nKE0bLZQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Insurance Saver: what to check before you buy on price | DailyPicks</title>
+    <meta name="description" content="Single trip cover with no age limits, medical screening and a family-run broker: the four questions that decide whether a cheap quote is actually cover.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: December 14, 2025 | Category: Travel</div>
+    <h1>Travel Insurance Saver: what to check before you buy on price</h1>
+    <div class="article-body">
+        <p>Travel insurance is the only purchase where the cheapest option and the right option can look identical until the day you claim. That is why the headline on this site is phrased the way it is — save on travel insurance, without scrimping on cover — rather than simply promising the lowest price. A quote is a number; cover is a set of limits, exclusions and conditions. The work of buying well is comparing the second thing while looking at the first.</p>
+        <h2>Start with the trip, not the price</h2>
+        <p>The site's entry point is <strong>single trip travel insurance</strong>, described as a quick quote for a one-off trip abroad, with <strong>no age limits</strong>. That last detail matters more than it sounds: age is the factor that quietly pushes many travellers out of standard policies, and a provider that states no age limits for single trips is worth a look precisely because the alternative is often a specialist policy at a specialist price. If you take one trip a year, a single trip policy is the shape you want. If you take four, the arithmetic changes and it is worth asking whether a multi-trip policy prices better.</p>
+        <table>
+            <thead><tr><th>What to check</th><th>Why it decides the claim</th><th>Typical gap</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Emergency medical limit</td><td>The one number that can bankrupt a trip</td><td>Limit too low for the destination</td></tr>
+            <tr>
+            <td>Repatriation</td><td>Getting you home is separate from treatment</td><td>Included in medical limit only</td></tr>
+            <tr>
+            <td>Pre-existing conditions</td><td>Undisclosed conditions void the policy</td><td>Declared but excluded</td></tr>
+            <tr>
+            <td>Cancellation cover</td><td>Pays before you travel, not after</td><td>Limit below trip cost</td></tr>
+            <tr>
+            <td>Activity cover</td><td>Sports are excluded by default</td><td>Adventure activity not listed</td></tr>
+            <tr>
+            <td>Excess</td><td>The first part of every claim is yours</td><td>High excess on a cheap quote</td></tr>
+            <tr>
+            <td>Destination and duration</td><td>Cover is priced to a region and a number of days</td><td>Trip longer than the policy period</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/abd9yA9tMYJpILHgjKVeyssKN6VRPw_bNOqpj7jO6Pkw0xNDRJrToJ0d1zMZsOyEBNyjZfpx53mfSNbIP_aa6IAUYrToRrsQiwjZJlCmDQAQ_c_c?url=https%3A%2F%2Fwww.travelinsurancesaver.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Travelinsurancesaver</a>.</p>
+        <h2>Medical cover is the policy, everything else is trimming</h2>
+        <p>A travel policy is bought for one scenario: you become ill or injured abroad and the bill is larger than your savings. Every other element — a delayed bag, a cancelled hotel — is a convenience compared with that. So read the emergency medical limit first, then the repatriation wording, then the excess. If the medical limit is generous but the excess is high, you are covered for catastrophe and paying for the small stuff yourself, which is a rational trade. If the medical limit is thin, no amount of gadget cover compensates.</p>
+        <h2>The pre-existing condition question is not optional</h2>
+        <p>The site keeps a section for people <strong>struggling to find suitable medical cover</strong>, and that phrasing tells you the honest difficulty in this market. Conditions that need declaring range from the obvious to the mundane: a recent investigation, a change of medication, a waiting list appointment. Declare them and accept a higher premium or an exclusion, because a policy bought without disclosure is a policy that can be declined exactly when you need it. The cost of declaring is a few pounds; the cost of not declaring is the whole claim.</p>
+        <h2>A family company with clout: what that means for you</h2>
+        <p>The <strong>A family company, with some serious clout</strong> line is doing two jobs: it says you will deal with people rather than a queue, and it says the policies sit behind a substantial insurer. The second half is the one to verify, because the name on the policy schedule — the underwriter — is who pays the claim, not the broker. Ask for the underwriter's name and check it is a firm you would be comfortable claiming against. A friendly broker is pleasant; a solvent underwriter is essential.</p>
+        <h2>Use the phone, not just the form</h2>
+        <p>There is a <strong>Want to talk</strong> route on the page, and for anything other than a plain vanilla trip it is the better channel. A form cannot ask you the follow-up question that matters — how long you have been on the medication, whether the condition is stable, whether the cruise stops in a country outside the regional band. A ten-minute call can produce a policy that actually covers you, while a quick online purchase can produce one with an exclusion you did not read. Use the form for a price indication, use the phone before you pay for anything complicated.</p>
+        <h2>Where the savings genuinely come from</h2>
+        <p>Cheaper travel insurance usually comes from four places: a higher excess, a lower medical limit, a narrower region definition, and a shorter trip duration. None of those are automatically bad, and all of them are visible if you read the schedule. The saving that is genuinely free comes from buying the right shape of policy for your trip and declaring your circumstances honestly, which avoids paying for cover you cannot use. The saving that is not free is the one that quietly removes the thing you are buying insurance for.</p>
+        <h2>A short pre-purchase checklist</h2>
+        <ul>
+            <li>Write down the trip: destination, dates, cost, and everyone travelling.</li>
+            <li>Check the emergency medical limit and the repatriation wording first.</li>
+            <li>Declare every condition and every medication, including recent changes.</li>
+            <li>Confirm the excess, and decide whether a higher one suits you.</li>
+            <li>List the activities you will actually do and check each is covered.</li>
+            <li>Ask for the underwriter's name before you pay.</li>
+        </ul>
+        <blockquote><p>A quote is a number and cover is a set of limits: compare the second, then decide whether the first is a saving.</p></blockquote>
+        <h2>One trip or a year of trips</h2>
+        <p>Single trip cover is priced per journey, so its value depends on how many journeys you take. Two or three short trips in a year can make a single trip policy look cheap until you add them up, and that is the point at which you should ask what a multi-trip option would cost. Do the addition before you decide, not after. And if a trip is already booked, buy the cover on the same day you book: cancellation cover that starts later than your booking is cover you paid for and cannot use.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/abd9yA9tMYJpILHgjKVeyssKN6VRPw_bNOqpj7jO6Pkw0xNDRJrToJ0d1zMZsOyEBNyjZfpx53mfSNbIP_aa6IAUYrToRrsQiwjZJlCmDQAQ_c_c?url=https%3A%2F%2Fwww.travelinsurancesaver.co.uk" target="_blank" rel="sponsored nofollow noopener">Get a travel insurance quote</a></p>
+        </div>
+        <p>In short: price the trip first, read the medical and repatriation limits before anything else, declare every condition, confirm the excess and the activities, and ask who the underwriter is. Premiums and policy terms change, so the schedule attached to the quote you accept is the document that governs your cover.</p>
+        <p style="font-size:13px;color:#888;">Travelinsurancesaver 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/abd9yA9tMYJpILHgjKVeyssKN6VRPw_bNOqpj7jO6Pkw0xNDRJrToJ0d1zMZsOyEBNyjZfpx53mfSNbIP_aa6IAUYrToRrsQiwjZJlCmDQAQ_c_c?url=https%3A%2F%2Fwww.travelinsurancesaver.co.uk" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

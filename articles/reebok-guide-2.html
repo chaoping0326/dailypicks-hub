@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ريبوك الإمارات: اقرأ الخصم الحقيقي قبل أن تدفع | DailyPicks</title>
+    <meta name="description" content="كيف تفرّق في متجر ريبوك الإمارات بين خصم 58٪ على Club C 85 وسعر كامل على Nano X5 Edge، وكيف تصل سلة التسوق إلى حد التوصيل المجاني.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: May 17, 2026 | Category: Footwear</div>
+    <h1>ريبوك الإمارات: اقرأ الخصم الحقيقي قبل أن تدفع</h1>
+    <div class="article-body">
+        <p>لافتة «حتى 60٪» ليست سعرًا، بل سقفًا. في متجر ريبوك الإمارات يظهر هذا الفرق بوضوح: حذاء Club C 85 للرجال معروض بـ189 بدل 449 بخصم 58٪، والنسخة النسائية بـ189 بدل 459 بخصم 59٪، بينما يقف Workout Plus عند 549 بلا خصم، وClassic Leather عند 469 بلا خصم. أي أن نصف المتجر داخل العرض ونصفه خارجه، والقرار كله يتعلق بمعرفة أي نصف تحتاجه فعلًا قبل أن تفتح السلة.</p>
+        <h2>الخصم يظهر في السعر القديم لا في اللافتة</h2>
+        <p>الطريقة الوحيدة لمعرفة قيمة العرض هي النظر إلى السعر المشطوب بجانب السعر الحالي. عندما يكون الفرق كبيرًا، كما في Club C 85 حيث ينزل السعر من 449 إلى 189، تكون القيمة حقيقية والتخفيض محسوب على سعر كان معروضًا فعلًا. وعندما يقف الطراز بسعر واحد دون شطب، فلا يوجد خصم أصلًا حتى لو كان المتجر يعلن عن تخفيضات تصل إلى 60٪ في الأعلى. هذه ليست حيلة، لكنها تحتاج إلى عين تقرأ السطرين لا اللافتة.</p>
+        <p>وهناك تفصيل ثانٍ يغيّر الحساب: نسبة الخصم تختلف بين النسختين الرجالية والنسائية للطراز نفسه، 58٪ مقابل 59٪ في حالة Club C 85. الفرق بسيط هنا، لكنه يصبح مهمًا عندما تشتري أكثر من زوج في الطلب نفسه، أو عندما يكون المقاس المتاح لك في النسخة الأقل خصمًا. ابدأ من المقاس المتوفر، ثم انظر إلى النسبة، لا العكس.</p>
+        <table>
+            <thead><tr><th>الطراز</th><th>الاستخدام</th><th>السعر المعروض</th><th>ملاحظة</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Nano X5 Edge</td><td>تدريب</td><td>519</td><td>إصدار جديد</td></tr>
+            <tr>
+            <td>Nano Gym 2.0</td><td>تدريب وصالة</td><td>529</td><td>الأغلى في فئة التدريب</td></tr>
+            <tr>
+            <td>Club C 85</td><td>لايف ستايل</td><td>189 بدل 449</td><td>خصم 58٪ للرجال</td></tr>
+            <tr>
+            <td>Court Advance</td><td>لايف ستايل</td><td>299</td><td>وصل حديثًا</td></tr>
+            <tr>
+            <td>Classic Leather</td><td>لايف ستايل ورانينج</td><td>469</td><td>بلا خصم</td></tr>
+            <tr>
+            <td>Jogger Lite</td><td>لايف ستايل</td><td>149</td><td>الأقل سعرًا</td></tr>
+            <tr>
+            <td>Princess</td><td>نسائي</td><td>159</td><td>فئة لايف ستايل</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/cc93nAC92Cd6Cjw2B7dH6AxJr5g0NaECtN2wWGfv2rk2cH8d96Ol6Yv6mwdV5EF8LnEtJUzX80y9ucBC8BX9iqxeXVxCEzOHjyF5s5lAbg_c_c?url=https%3A%2F%2Fwww.reebok.ae%2F" target="_blank" rel="sponsored nofollow noopener">Shop Reebok</a>.</p>
+        <h2>السعر الرخيص لا يعني الحذاء المناسب</h2>
+        <p>أرخص طرازين في المتجر هما Jogger Lite بـ149 وPrincess بـ159، وكلاهما مصنّف لايف ستايل لا تدريب. من يشتري أحدهما لأنه أرخص ثم يستخدمه في الجري سيدفع الفرق مرة أخرى في زوج ثانٍ. وفي المقابل، من يريد حذاء تمرين فعلي سيجد أن Nano Gym 2.0 بـ529 وNano X5 Edge بـ519 هما المدخل الصحيح، وأن كلفتهما الحقيقية تقل عن كلفة زوجين رخيصين لا يؤديان الغرض. القاعدة هنا أن تختار الفئة أولًا ثم تبحث عن الخصم داخلها.</p>
+        <p>والفئات على الموقع واضحة: Training وRunning وBasketball وFootball وClassics. من يبحث عن الجري يجب أن يبدأ من Running، ومن يبحث عن الصالة من Training، ومن يريد حذاء يومي من Classics أو Lifestyle. الخطأ الشائع أن يبدأ المستخدم من صفحة التخفيضات ثم يحاول إقناع نفسه بأن ما وجده يناسب استخدامه. الصفحة لا تعرف استخدامك، وأنت تعرفه.</p>
+        <h2>الرقم الأهم في السلة: 250 درهمًا</h2>
+        <p>التوصيل مجاني للطلبات التي تتجاوز 250 درهمًا داخل الإمارات، وهذا الرقم يجب أن يكون في رأسك قبل أن تدفع. حذاء Jogger Lite بـ149 وحذاء Princess بـ159 يصنعان سلة بـ308، ويتجاوزان الحد بسهولة. أما شراء زوج واحد بـ149 أو بـ189 فيبقى تحته، وتضيف عليه كلفة الشحن. لذلك يصبح السؤال العملي: هل أحتاج شيئًا آخر بقيمة 100 درهم تقريبًا؟ إن كانت الإجابة نعم، فإضافته توفر الشحن؛ وإن كانت لا، فالأفضل أن تدفع الشحن بدلًا من شراء ما لا تحتاجه.</p>
+        <h2>التقسيط يغيّر قرار الطراز الغالي</h2>
+        <p>المتجر يتيح الدفع لاحقًا عبر Tabby أو Tamara، وهو ما يجعل الطرازات في نطاق 519 و529 و549 قابلة للمقارنة مع الطرازات الأرخص بدل استبعادها من البداية. لكن التقسيط لا يجعل الحذاء أرخص، بل يوزّع الكلفة فقط. القاعدة التي أنصح بها: استخدم التقسيط عندما تكون واثقًا من الطراز والمقاس، لا عندما تكون واثقًا من السعر وحده. إرجاع مقاس خاطئ من طلب مقسّط يبقى إجراءً كاملًا.</p>
+        <h2>أين تبدأ التصفّح داخل الصفحة</h2>
+        <p>الصفحة الرئيسية مقسّمة إلى أقسام تخدم قرارات مختلفة: قسم TRENDING بتبويباته الأربعة (Best Sellers وNew Arrivals وClassics وNano) يعرض الأكثر مبيعًا والواصل حديثًا، وقسم BLACK NOVEMBER SALE مخصّص للعرض الموسمي، ثم أقسام الفئات الرياضية. من يريد مقارنة سعرية سريعة يبدأ من TRENDING، ومن يريد تخفيضًا موسميًا يبدأ من قسم العرض، ومن يعرف ما يريده يذهب مباشرة إلى فئة الرياضة. الخلط بين هذه المداخل هو سبب معظم عمليات الشراء التي تُندَم عليها لاحقًا.</p>
+        <h2>برنامج المكافآت: اقرأ المستويات قبل التسجيل</h2>
+        <p>يقدّم المتجر رصيدًا يُجمع مع كل طلب ويُستبدل لاحقًا، مع ثلاثة مستويات هي Classic وSilver وElite بحدود إنفاق 10 و500 و1,300 على الترتيب كما هي معروضة في لوحة المكافآت. وهناك أيضًا دعوة صديق: يحصل من تدعوه على 15٪ استرداد نقدي، وتحصل أنت على 15 دولارًا رصيدًا عند شرائه. هذه البرامج لا تغيّر سعر الحذاء الذي تشتريه الآن، لكنها تغيّر كلفة الطلب الثاني، وهي سبب معقول لإنشاء الحساب قبل الدفع لا بعده، لأن الرصيد يُحسب على الطلب الذي يسبقه لا على الطلب نفسه.</p>
+        <ul>
+            <li>اقرأ السعر المشطوب بجانب السعر الحالي، لا نسبة الخصم في اللافتة.</li>
+            <li>حدّد الفئة أولًا: Training للصالة وRunning للجري وClassics لليومي.</li>
+            <li>تأكد من المقاس قبل حساب النسبة، فالمقاس المتاح قد يكون في النسخة الأقل خصمًا.</li>
+            <li>احسب السلة مقابل حد 250 درهمًا قبل اختيار طريقة الدفع.</li>
+            <li>استخدم التقسيط للطراز الذي اخترته بثقة، لا لتبرير طراز أغلى.</li>
+            <li>أنشئ الحساب قبل الطلب لتجميع الرصيد ودعوة صديق.</li>
+        </ul>
+        <h2>ما لا أشتريه أولًا</h2>
+        <p>لا أشتري زوجين من فئة لايف ستايل في طلب واحد، لأن الفرق بينهما في الاستخدام شبه معدوم والفرق في السعر كبير. ولا أشتري Nano X5 Edge لأن بيير جاسلي يتدرّب به، فذلك سبب جيد للفضول وسيئ للقرار؛ الطراز إصدار جديد بـ519، ومن يبدأ التدريب لا يحتاج أحدث إصدار. ولا أشتري من قسم Basketball أو Football لمجرد أن فيه خصمًا، لأن الفئة نفسها هي التي تحدّد إن كان الحذاء سيُستخدم أصلًا.</p>
+        <blockquote><p>الخصم الحقيقي هو الفرق بين السعرين لا النسبة المعلنة، والزوج المناسب هو الذي يطابق فئته استخدامك، لا الذي يطابق لافتة المتجر.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/cc93nAC92Cd6Cjw2B7dH6AxJr5g0NaECtN2wWGfv2rk2cH8d96Ol6Yv6mwdV5EF8LnEtJUzX80y9ucBC8BX9iqxeXVxCEzOHjyF5s5lAbg_c_c?url=https%3A%2F%2Fwww.reebok.ae%2F" target="_blank" rel="sponsored nofollow noopener">تسوّق ريبوك</a></p>
+        </div>
+        <p>ابدأ من الفئة، ثم اقرأ السعرين، ثم احسب السلة مقابل حد 250 درهمًا، وأخّر الحديث عن التقسيط حتى تتأكد من المقاس. بهذا الترتيب يصبح عرض «حتى 60٪» معلومة مفيدة بدل أن يكون سببًا لشراء حذاء لا تحتاجه.</p>
+        <p style="font-size:13px;color:#888;">Reebok 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/cc93nAC92Cd6Cjw2B7dH6AxJr5g0NaECtN2wWGfv2rk2cH8d96Ol6Yv6mwdV5EF8LnEtJUzX80y9ucBC8BX9iqxeXVxCEzOHjyF5s5lAbg_c_c?url=https%3A%2F%2Fwww.reebok.ae%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

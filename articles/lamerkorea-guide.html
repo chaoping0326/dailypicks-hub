@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>라 메르 홀리데이 세트, 76만 원과 28만 원 사이에서 고르는 다섯 가지 기준 | DailyPicks</title>
+    <meta name="description" content="카밍 하이드레이션 컬렉션 76만 원과 홀리데이 미니 세트 28만 원, 무엇이 다르고 누구에게 맞는지. 샘플과 루틴 진단을 결제 전에 쓰는 순서와, 선물 날짜를 지키는 배송 확인 요령까지 차례대로 정리한 구매 가이드입니다.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: April 13, 2026 | Category: Lifestyle</div>
+    <h1>라 메르 홀리데이 세트, 76만 원과 28만 원 사이에서 고르는 다섯 가지 기준</h1>
+    <div class="article-body">
+        <p>선물을 고를 때 가장 오래 걸리는 지점은 브랜드가 아니라 가격대다. 라 메르 코리아의 홀리데이 페이지에는 세트가 두 갈래로만 놓여 있어서 선택지가 많지 않은데, 문제는 그 두 개의 차이가 크기만이 아니라는 점이다. 하나는 카밍 하이드레이션 컬렉션 세트로 ₩761,000이고, 다른 하나는 라 메르 홀리데이 미니 세트로 ₩285,000이다. 이 두 숫자 사이에서 흔들린다면 먼저 정해야 하는 것은 예산이 아니라 받는 사람의 루틴이다. 금액을 먼저 정하고 그 안에서 가장 커 보이는 것을 고르는 순서로는, 상자를 열었을 때 남는 것이 반밖에 없는 선물이 된다. 이 글은 두 세트를 실제로 비교하는 순서, 즉 루틴 확인, 향 확인, 배송 확인의 세 단계로 정리했다.</p>
+        <h2>차이는 용량이 아니라 루틴의 길이</h2>
+        <p>가격 차이를 보면 자연스럽게 용량이 두 배 이상인지부터 계산하게 되지만, 실제로 갈리는 것은 그 제품이 몇 단계짜리 루틴을 완성하느냐다. <strong>카밍 하이드레이션 컬렉션</strong>은 진정과 수분이라는 한 가지 축을 제대로 가져가는 구성이라 이미 쓰던 제품이 있는 사람에게도, 새로 루틴을 세우는 사람에게도 말이 된다. 반대로 <strong>홀리데이 미니 세트</strong>는 여러 제품을 조금씩 경험하는 쪽에 가깝다. 처음 라 메르를 접하는 사람에게 큰 세트를 권하면 절반은 화장대 한쪽에 남고, 이미 루틴이 잡힌 사람에게 미니 세트를 권하면 일주일 만에 동이 난다. 이 한 줄이 두 세트의 실질적인 차이다.</p>
+        <h2>받는 사람이 먼저, 예산은 그다음</h2>
+        <p>선물은 늘 같은 순서로 실패한다. 예산을 먼저 정하고 그 안에서 가장 커 보이는 것을 고르는 방식이다. 순서를 뒤집으면 판단이 훨씬 빨라진다. 받는 사람이 지금 쓰는 루틴이 몇 단계인지, 여행을 자주 다니는지, 화장대에 제품을 둘 공간이 남아 있는지를 먼저 확인하라. 여행이 잦고 제품을 나눠 들고 다니는 사람에게는 미니 세트가 실사용률에서 이기고, 집에서 루틴을 끝까지 가져가는 사람에게는 컬렉션이 이긴다. 두 세트 모두 홀리데이 시즌에 맞춰 나온 구성이라 겉포장은 비슷해 보이지만, 문을 열었을 때의 사용 계획은 완전히 다르다.</p>
+        <table>
+            <thead><tr><th>세트</th><th>가격</th><th>이런 경우에 맞다</th><th>이럴 땐 피한다</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>카밍 하이드레이션 컬렉션 세트</td><td>₩761,000</td><td>이미 루틴이 있고 진정·수분 단계를 채우려는 사람</td><td>라 메르를 처음 쓰는 사람에게 선물할 때</td></tr>
+            <tr>
+            <td>라 메르 홀리데이 미니 세트</td><td>₩285,000</td><td>여러 제품을 조금씩 써보려는 사람, 여행이 잦은 사람</td><td>매일 같은 제품을 끝까지 쓰는 사람에게</td></tr>
+            <tr>
+            <td>두 세트를 함께</td><td>두 가격의 합으로 비교</td><td>부모님과 본인처럼 두 사람 몫을 한 번에 살 때</td><td>한 사람 몫으로 사면서 용량만 늘리려 할 때</td></tr>
+            <tr>
+            <td>미니 세트 두 개</td><td>세트 가격의 두 배</td><td>서로 다른 루틴을 가진 두 사람에게 줄 때</td><td>같은 사람에게 같은 구성을 두 번 줄 때</td></tr>
+            <tr>
+            <td>컬렉션 하나와 샘플</td><td>세트 가격 기준</td><td>큰 세트를 사기 전에 향을 확인하려는 사람</td><td>이미 향을 알고 용량만 필요한 사람</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/3f76ghiesja7_adnbwGwgzgx4dKjnPZBFpgjepnBzUM5ZjCE2kxiCOgkPyhIn1JJSA1X0MJUcZNlESnOH_aUFWFqXNOsUSd2fEu0oI3VpibQ_c_c?url=https%3A%2F%2Fwww.lamerkorea.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lamerkorea</a>.</p>
+        <p>표를 예산표로 읽지 말고 사용 계획표로 읽는 편이 낫다. 같은 금액을 쓰더라도 한 사람의 루틴을 완성하는 쪽과 두 사람의 시작을 만드는 쪽은 결과가 다르다. 특히 두 사람 몫을 살 때는 세트를 두 개 고르는 것보다, 한 사람에게 맞는 세트를 고르고 나머지는 샘플로 채우는 편이 만족도가 높다. 표의 마지막 두 줄은 예산이 아니라 확인 순서를 위한 줄이다.</p>
+        <h2>샘플과 루틴 진단을 먼저 쓰는 방법</h2>
+        <p>페이지에는 <em>컴플리멘터리 샘플</em>과 <em>맞춤 루틴 찾기</em>가 함께 있다. 이 두 가지를 결제 전에 활용하면 세트 선택의 정확도가 올라간다. 루틴 진단은 지금 쓰는 제품군을 기준으로 어떤 단계가 비어 있는지 확인하는 용도이고, 샘플은 큰 세트를 사기 전에 질감과 향을 먼저 확인하는 용도다. 큰 지출을 앞두고 작은 확인을 건너뛰는 것이 가장 비싼 실수다. 특히 향은 설명을 읽는 것보다 피부에 한 번 발라 보는 쪽이 판단이 빠르다.</p>
+        <ul>
+            <li>루틴 진단으로 비어 있는 단계를 먼저 확인하고, 그 단계를 채우는 세트를 고른다.</li>
+            <li>큰 세트를 사기 전에 샘플로 향과 질감을 확인한다. 향은 취향 문제라 설명으로는 남지 않는다.</li>
+            <li>미니 세트는 여행용으로 한 개 더 사 두는 편이, 큰 세트 하나를 나눠 쓰는 것보다 오래 간다.</li>
+            <li>결제 전에 라이브 채팅으로 구성품과 배송 일정을 확인한다. 시즌 한정 구성은 문의가 가장 정확하다.</li>
+            <li>선물 날짜가 정해져 있다면 배송 소요일을 먼저 확인하고, 늦을 경우를 대비해 미니 세트를 예비로 잡아 둔다.</li>
+        </ul>
+        <h2>선물이라면 포장보다 구성이 먼저다</h2>
+        <p>홀리데이 시즌에는 포장이 눈에 띄어서 포장으로 결정을 끝내기 쉽다. 하지만 받는 사람이 실제로 기억하는 것은 상자를 열었을 때의 구성이다. 큰 세트는 상자를 열었을 때의 인상이 강하고, 미니 세트는 쓰기 시작한 뒤의 편안함이 강하다. 상대가 어느 쪽을 기억할지 생각해 보면 답이 나온다. 페이지의 <em>홀리데이 아이코닉 기프트</em>와 <em>리미티드 에디션 세트</em> 섹션은 이 기준으로 훑는 것이 빠르다. <em>새로운 챕터의 시작</em>, <em>매 순간 가득한 즐거움</em> 같은 문장은 분위기를 만드는 문장이므로, 판단은 구성품 목록에서 하는 편이 낫다.</p>
+        <h2>가격을 비교하는 세 가지 방법</h2>
+        <p>첫째, 세트 가격을 구성품 수로 나눠 본다. 이때 개수가 아니라 단계 수로 나누는 것이 실제 사용에 가깝다. 둘째, 같은 제품을 단품으로 살 때와 비교한다. 이 비교는 세트가 유리한 경우와 그렇지 않은 경우를 동시에 보여 준다. 셋째, 다음 시즌까지 쓸 수 있는 양인지 확인한다. 아무리 단가가 낮아도 두 계절을 넘기면 쓰지 않게 된다. 세 가지를 모두 만족하는 쪽이 대개 미니 세트이고, 한 사람의 루틴을 완성하는 쪽이 컬렉션이다. 비교를 마쳤다면 마지막으로 배송일을 확인하라. 아무리 잘 고른 세트도 날짜를 놓치면 선물이 아니라 숙제가 된다.</p>
+        <h2>라이브 채팅은 결제 직전에 쓴다</h2>
+        <p>페이지 하단의 <em>라이브 채팅</em>은 시즌 구성이 바뀔 때 가장 정확한 정보를 준다. 결제 직전에 세 가지만 물으면 충분하다. 지금 주문하면 언제 도착하는지, 세트 구성이 페이지에 적힌 그대로인지, 샘플이 함께 오는지. 이 세 질문은 선물 날짜를 지키는 데 직접 영향을 준다. 문의를 오전에 남기면 같은 날 답을 받을 가능성이 높으므로, 마감이 가까울수록 시간을 아끼는 쪽은 채팅이다. 반대로 여유가 있다면 채팅보다 페이지의 구성품 목록을 직접 읽는 편이 정확하다. 목록은 바뀌지 않지만 답변은 사람에 따라 조금씩 달라지기 때문이다.</p>
+        <blockquote><p>좋은 세트는 많이 들어 있는 세트가 아니라, 끝까지 쓰게 되는 세트다.</p></blockquote>
+        <h2>사지 말아야 할 세 가지</h2>
+        <p>첫째, 루틴이 이미 완성된 사람에게 컬렉션을 사는 것은 같은 단계를 두 번 만드는 일이 된다. 둘째, 향을 모르는 사람에게 큰 세트를 사는 것은 취향을 대신 정해 주는 일이다. 셋째, 시즌 한정이라는 이유만으로 사는 것은 다음 시즌에 같은 고민을 반복하는 일이다. 세 가지 모두 제품의 문제가 아니라 순서의 문제이므로, 샘플과 진단을 먼저 쓰면 대부분 피할 수 있다. 특히 세 번째는 지출이 두 번 반복되는 구조라 가장 비싼 실수다. 반대로 이 세 가지만 피하면, 남는 선택은 두 세트 중 하나로 자연스럽게 좁혀진다.</p>
+        <h2>결제 전에 확인할 것</h2>
+        <p>가격과 구성은 시즌에 따라 바뀌므로 결제 직전에 상품 페이지에서 한 번 더 확인하는 것이 안전하다. 배송 일정, 샘플 포함 여부, 세트 구성품의 개별 용량을 함께 보면 선물 날짜를 맞추기 쉬워진다. 두 세트 중 어느 쪽인지 아직 정하지 못했다면, 받는 사람의 루틴 단계를 세어 보는 것이 가장 빠른 결론이다. 마지막으로, 예산이 정해져 있다면 가격이 낮은 세트를 고르고 남은 금액을 다른 선물에 쓰는 편이, 상자를 크게 만드는 것보다 만족도가 높다.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/3f76ghiesja7_adnbwGwgzgx4dKjnPZBFpgjepnBzUM5ZjCE2kxiCOgkPyhIn1JJSA1X0MJUcZNlESnOH_aUFWFqXNOsUSd2fEu0oI3VpibQ_c_c?url=https%3A%2F%2Fwww.lamerkorea.com%2F" target="_blank" rel="sponsored nofollow noopener">라 메르 코리아에서 세트 보기</a></p>
+        </div>
+        <p>가격과 구성은 시즌마다 달라지므로 주문 전에 상품 페이지에서 최종 구성을 확인하는 편이 좋다. 확인해야 할 것은 세 가지다. 루틴 단계, 향의 취향, 그리고 받는 날짜다.</p>
+        <p style="font-size:13px;color:#888;">Lamerkorea 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/3f76ghiesja7_adnbwGwgzgx4dKjnPZBFpgjepnBzUM5ZjCE2kxiCOgkPyhIn1JJSA1X0MJUcZNlESnOH_aUFWFqXNOsUSd2fEu0oI3VpibQ_c_c?url=https%3A%2F%2Fwww.lamerkorea.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

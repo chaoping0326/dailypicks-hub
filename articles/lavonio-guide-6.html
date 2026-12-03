@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavonio.fr : remplir le panier pièce par pièce | DailyPicks</title>
+    <meta name="description" content="Salle de bain, cuisine, buanderie, placard : quatre listes pour un seul panier. Comment choisir les lots économiques et quand la livraison rapide est inutile.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: April 7, 2026 | Category: Lifestyle</div>
+    <h1>Lavonio.fr : remplir le panier pièce par pièce</h1>
+    <div class="article-body">
+        <p>Remplir un panier en ligne ressemble à une promenade dans un magasin : on part pour du savon et on rentre avec trois paquets de quelque chose. Lavonio.fr propose pourtant une entrée plus calme, avec des titres comme <em>Toute la maison dans un seul panier</em> et <em>Remplissez votre panier</em>. La bonne méthode consiste à faire sa liste pièce par pièce, puis à chercher chaque ligne, plutôt que de parcourir les <em>Catégories les plus recherchées</em> en espérant tomber sur une idée.</p>
+        <h2>Le bon ordre : par pièce, pas par rayon</h2>
+        <p>Un rayon en ligne regroupe des produits qui se ressemblent ; une pièce regroupe des produits qui servent ensemble. C'est la seconde logique qui évite les doublons, parce qu'on ne voit pas qu'on a déjà trois nettoyants pour la même surface. Commencez par la salle de bain, passez à la cuisine, puis à la buanderie, et terminez par le placard à provisions. Chaque zone produit une liste courte, et les quatre listes réunies donnent un panier qui correspond réellement à la maison.</p>
+        <h2>Quatre zones, quatre listes</h2>
+        <p>Chaque zone a son propre rythme d'achat, et c'est ce rythme qui détermine le format à choisir. La salle de bain se rachète lentement et par petites quantités. La cuisine se rachète souvent, en petite quantité mais régulièrement. La buanderie se rachète rarement et en gros, parce que le produit ne s'abîme pas. Le placard, enfin, se remplit par envies et c'est là que les <em>Alimentation et en-cas</em> deviennent dangereux : on achète pour une occasion, pas pour la semaine.</p>
+        <table>
+            <thead><tr><th>Zone</th><th>Ce qu'on y met</th><th>Rythme d'achat</th><th>Erreur fréquente</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Salle de bain</td><td>Savons, soins, bain</td><td>Lent, à l'unité</td><td>Deuxième flacon entamé avant la fin du premier</td></tr>
+            <tr>
+            <td>Cuisine</td><td>Entretien, consommables</td><td>Régulier, petite contenance</td><td>Acheter en grand un produit qu'on n'utilise pas</td></tr>
+            <tr>
+            <td>Buanderie</td><td>Lessive et soins du linge</td><td>Rare, gros format</td><td>Panacher deux parfums et n'en finir aucun</td></tr>
+            <tr>
+            <td>Placard</td><td>Épicerie, en-cas</td><td>Par envie</td><td>Remplir pour une occasion et laisser périmer</td></tr>
+            <tr>
+            <td>Beauté</td><td>Sélection visage et corps</td><td>Au coup par coup</td><td>Prendre un lot avant d'avoir testé le produit</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/0497huupLlvRbmuLwj4570l25LW826vtb7ZcffDQ06gvSFmSTmfTjgR52IeMGaQ77va7vxYYnyRAMEPOEOdCuEZ1JQFmWJbydj1G29NXXA_c_c?url=https%3A%2F%2Fwww.lavonio.fr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lavonio</a>.</p>
+        <p>La dernière colonne vaut plus que les trois autres. Un panier bien construit n'est pas un panier plein : c'est un panier dont chaque ligne a une raison et une date de consommation.</p>
+        <h2>Lots économiques : la vraie question est le rangement</h2>
+        <p>La page sépare <em>Vos favoris en lots économiques</em> du reste du catalogue, et le mot important est « économiques ». Un lot ne fait gagner de l'argent que si les unités sont consommées. Pour la lessive ou les recharges d'entretien, le raisonnement est simple : le produit ne s'abîme pas, il sera utilisé, l'économie est réelle. Pour les soins et les produits de saison, la même remise devient une perte, parce que la deuxième unité reste au fond du placard jusqu'à la date limite.</p>
+        <h2>Beauté : un lot ne se teste pas</h2>
+        <p><em>Notre sélection beauté</em> obéit à une autre règle : c'est la peau qui décide, pas la remise. Un lot de deux ou trois unités est donc exactement ce qu'il ne faut pas prendre pour découvrir une marque. Achetez une unité, utilisez-la un mois, et revenez seulement si elle convient. Si deux personnes l'utilisent à la maison, le lot redevient logique, parce qu'il a de bonnes chances d'être terminé.</p>
+        <ul>
+            <li>Faites la liste par pièce, puis cherchez chaque ligne une par une.</li>
+            <li>Pour un lot, calculez le prix à l'unité et comparez-le à ce que vous payez déjà, pas au prix barré.</li>
+            <li>Ne prenez jamais un lot pour tester une marque ou un parfum inconnu.</li>
+            <li>Vérifiez la contenance réelle : deux formats proches ne rendent pas le même service.</li>
+            <li>Gardez un œil sur les conditions de retour avant de valider, la page <em>Livraison et paiement</em> les détaille.</li>
+        </ul>
+        <h2>Livraison : avantageuse ou rapide</h2>
+        <p>Le site distingue une <em>livraison avantageuse</em> et une <em>livraison rapide</em>, avec le choix entre domicile et point relais. Ce n'est pas un détail : le format du panier dépend de la livraison. Un gros bidon se fait livrer à domicile, un petit réassort se retire en relais. La livraison rapide ne sert qu'à réparer un oubli, pas à faire des courses en avance. Choisir la lente quand on a une semaine devant soi, c'est déjà une remise.</p>
+        <h2>Promotions : lire le prix à l'unité</h2>
+        <p>Le bloc <em>Promotions</em> met en avant des réductions et des formats, mais deux produits en promotion ne se comparent que sur le prix à l'unité. Regardez aussi si la remise porte sur la première unité ou sur la deuxième : dans le second cas, il faut acheter deux fois pour en profiter, et le calcul change. Enfin, une promotion sur un produit que vous n'utilisez pas n'est pas une économie, c'est une dépense. Une bonne habitude consiste à noter le prix habituel de cinq produits de la maison : c'est suffisant pour repérer une vraie remise sans passer la soirée à comparer.</p>
+        <blockquote><p>Un panier réussi n'est pas un panier plein, c'est un panier qui se vide.</p></blockquote>
+        <h2>Un foyer d'une personne ne remplit pas le même panier</h2>
+        <p>La taille du foyer change tout, et c'est la variable que les pages de promotions ne connaissent pas. Seul, un lot de six est presque toujours une erreur : il occupe la moitié d'un placard et se termine après la date limite. À deux, le même lot devient raisonnable sur les produits d'usage quotidien. À quatre, le format économique n'est plus un calcul mais une évidence pour la lessive et l'entretien. Avant de valider une remise sur la quantité, divisez par le nombre de personnes qui consomment réellement le produit — pas par le nombre de personnes qui vivent sous le toit.</p>
+        <h2>Ce qu'on laisse en rayon</h2>
+        <p>Laissez le second flacon si le premier n'est pas fini. Laissez le lot de soins d'une marque inconnue. Laissez l'article de saison que vous n'avez pas utilisé l'an dernier. Et laissez l'habitude de commencer par la page des promotions : commencez par le placard, terminez par la promotion, jamais l'inverse.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/0497huupLlvRbmuLwj4570l25LW826vtb7ZcffDQ06gvSFmSTmfTjgR52IeMGaQ77va7vxYYnyRAMEPOEOdCuEZ1JQFmWJbydj1G29NXXA_c_c?url=https%3A%2F%2Fwww.lavonio.fr%2F" target="_blank" rel="sponsored nofollow noopener">Découvrir la boutique Lavonio</a></p>
+        </div>
+        <p>Les prix, les promotions et les conditions de livraison changent régulièrement : vérifiez la fiche produit avant de payer. L'ordre des décisions, lui, ne change pas — la pièce, le format, puis la remise.</p>
+        <p style="font-size:13px;color:#888;">Lavonio 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/0497huupLlvRbmuLwj4570l25LW826vtb7ZcffDQ06gvSFmSTmfTjgR52IeMGaQ77va7vxYYnyRAMEPOEOdCuEZ1JQFmWJbydj1G29NXXA_c_c?url=https%3A%2F%2Fwww.lavonio.fr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1800PetMeds: buying parasite protection by molecule | DailyPicks</title>
+    <meta name="description" content="Credelio, NexGard, Bravecto, Trifexis, Heartgard and Revolution, from $37.35 to $154.09. How to read the active ingredients before the price tag.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: November 15, 2026 | Category: Pet Supplies</div>
+    <h1>1800PetMeds: buying parasite protection by molecule</h1>
+    <div class="article-body">
+        <p>Every product card in the 1800PetMeds best-seller row names a molecule in brackets before it names the brand: lotilaner and praziquantel, afoxolaner, fluralaner, spinosad and milbemycin oxime, ivermectin and pyrantel, selamectin. That bracket is the most useful text on the page. Two products that look like competitors are often the same job done with different chemistry, and one product selling for twice the price of another is sometimes covering a different parasite list rather than a better version of the same thing.</p>
+        <h2>The best-seller row, read as a list of jobs</h2>
+        <p>The featured products sort into three jobs once you read the brackets. Flea and tick chewables for dogs: <strong>Credelio Quattro</strong> at <strong>$37.35</strong>, <strong>NexGard</strong> at <strong>$91.39</strong>, <strong>Bravecto</strong> at <strong>$79.99</strong>. A broad dog chewable that adds heartworm and intestinal worms: <strong>Trifexis</strong> at <strong>$154.09</strong> and <strong>Heartgard Plus</strong> at <strong>$90.69</strong>. A topical for cats: <strong>Revolution</strong> at <strong>$114.97</strong>. The price spread inside one job is large, and it is the pack count behind each figure, not the quality of the molecule, that usually explains it.</p>
+        <table>
+            <thead><tr><th>Product</th><th>Active ingredient as listed</th><th>For</th><th>Price shown</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Credelio Quattro</td><td>lotilaner + praziquantel</td><td>Dogs, chewable</td><td>$37.35</td></tr>
+            <tr>
+            <td>NexGard</td><td>afoxolaner</td><td>Dogs, chewable</td><td>$91.39</td></tr>
+            <tr>
+            <td>Bravecto</td><td>fluralaner</td><td>Dogs, chewable</td><td>$79.99</td></tr>
+            <tr>
+            <td>Trifexis</td><td>spinosad + milbemycin oxime</td><td>Dogs, chewable</td><td>$154.09</td></tr>
+            <tr>
+            <td>Heartgard Plus</td><td>ivermectin/pyrantel</td><td>Dogs, chews</td><td>$90.69</td></tr>
+            <tr>
+            <td>Revolution</td><td>selamectin</td><td>Cats, topical</td><td>$114.97</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/a2beGykKNTN9BkLYYkgPxz_a5UwfFcme1fGKUdzh4891zikqowlZPDB6Ws_bjaQzFJScxeV6mMRPthIBHONU4TOs7BGIPGt36kLqd6AOE1XQ_c_c?url=https%3A%2F%2Fwww.1800petmeds.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop 1800petmeds</a>.</p>
+        <h2>Why the cheapest card is rarely the cheapest year</h2>
+        <p>A <strong>$37.35</strong> box and a <strong>$154.09</strong> box are not comparable until you know how many doses each contains and how often a dose is given. The page shows the price and the pack photo; the duration sits in the product detail. Divide the price by the number of doses in the box before you decide anything, and then multiply by the number of doses your animal needs in a year. That is the only arithmetic that turns this page into a decision, and it is why a cheap box with a short cover can cost more than an expensive box that lasts.</p>
+        <h2>Weight bands and species are not suggestions</h2>
+        <p>The same brand name appears at several strengths, and the strength has to match the animal in front of you. A chewable sold for a large dog is not a small dog's dose at half a tablet; it is a different formulation and a different licence. The cat topical on the list is a separate product for a separate species, not a smaller version of a dog product. Before you compare prices, write down the weight, the age and the species, then filter. Getting this wrong is the one mistake in this category that costs more than money.</p>
+        <h2>Shop by Condition and Brands A-Z are the two quiet tools</h2>
+        <p>The homepage carries a <strong>Shop by Condition</strong> entry point and a <strong>Shop Brands A-Z</strong> index, and both exist because this catalogue is not organised like a supermarket. If you already know the molecule or the brand, the A-Z index is faster than search. If you know the problem, the condition route is the honest one: it groups products by what they are meant to handle rather than by what they contain. The best-seller row is what other people buy; the condition list is what your animal needs. Those are different questions, and only one of them should drive the basket.</p>
+        <h2>The two AutoShip offers do different things</h2>
+        <p>Two subscription offers appear together, and they are not the same discount twice. <strong>STOCKUP40</strong> is <strong>40% off the first AutoShip order</strong>; the other line offers <strong>15% off a first AutoShip</strong>. A first-order discount is a one-off, so its value depends on how much you put in that first basket: on a <strong>$90.69</strong> order, 40% is roughly <strong>$36</strong> and 15% is roughly <strong>$14</strong>. The ongoing value of AutoShip, if there is one, lies in not running out rather than in the percentage, so check the renewal price before you treat the first order as the deal.</p>
+        <h2>Supplements are where the codes get specific</h2>
+        <p>The supplement promotion is narrower than the site-wide codes: <strong>20% off select supplements</strong> with <strong>SUP20</strong>, capped at <strong>$20</strong> of savings per order, with exclusions. A cap changes the maths. On a <strong>$38.90</strong> supplement, 20% is under <strong>$8</strong> and the cap never bites; on a large order the cap is reached and the effective percentage falls. If you are buying both a supplement and a parasite product, run the supplement order separately only if the shipping threshold still works, because <strong>free shipping starts at $49</strong>.</p>
+        <h2>What the brand history does and does not tell you</h2>
+        <p>The page notes <strong>30 years</strong> of pet care, which is a statement about the retailer's history rather than about any product on the shelf. The review counts under the products are more local and more useful: they range from a couple of dozen on a newer listing to well over two thousand on an established one, and a large count on a product that also appears in the best-seller row is a reasonable sign that the listing is current and stocked. Neither number tells you whether the molecule suits your animal. That question belongs to your vet, not to a star rating.</p>
+        <h2>A basket that survives the maths</h2>
+        <ul>
+            <li>Write down species, weight and age before filtering, and stay inside the matching strength.</li>
+            <li>Divide each price by the doses in the pack to compare cost per month, not cost per box.</li>
+            <li>Check whether the product covers the parasites you actually have a problem with, not the longest list.</li>
+            <li>Use the 40% first AutoShip on the largest one-off basket you are certain about, not on a trial.</li>
+            <li>Reach the $49 free-shipping line with something you will use, not with a filler.</li>
+            <li>Keep the prescription-type products in one order so the paperwork is handled once.</li>
+        </ul>
+        <blockquote><p>The bracket after the brand name matters more than the price: it tells you which job the product does, and the price only tells you how many doses are in the box.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Start with the condition, then the species and weight, then the molecule, and only then the price. If two products cover the same parasites, the cheaper cost per month wins. If one covers more, decide whether the extra cover is something your animal actually meets. Use the supplement code inside its cap, take the bigger of the two AutoShip offers once, and let the free-shipping threshold do the rest of the work rather than adding a second product you did not plan to buy.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/a2beGykKNTN9BkLYYkgPxz_a5UwfFcme1fGKUdzh4891zikqowlZPDB6Ws_bjaQzFJScxeV6mMRPthIBHONU4TOs7BGIPGt36kLqd6AOE1XQ_c_c?url=https%3A%2F%2Fwww.1800petmeds.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop 1800PetMeds</a></p>
+        </div>
+        <p>In summary: read the active ingredient first, compare cost per dose rather than box price, match strength to weight and species, and treat the first-order discounts as a one-time reduction. Prices and codes on the page change with promotions, so the figure in the cart is the one that counts.</p>
+        <p style="font-size:13px;color:#888;">1800petmeds 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/a2beGykKNTN9BkLYYkgPxz_a5UwfFcme1fGKUdzh4891zikqowlZPDB6Ws_bjaQzFJScxeV6mMRPthIBHONU4TOs7BGIPGt36kLqd6AOE1XQ_c_c?url=https%3A%2F%2Fwww.1800petmeds.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

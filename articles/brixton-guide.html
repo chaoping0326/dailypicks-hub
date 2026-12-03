@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brixton: Build the Week Around One Jacket | DailyPicks</title>
+    <meta name="description" content="The 76 Mechanics jacket, the flannel, the fleece and the caps, priced: how to build three outfits that share pieces, and what to skip at the till.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: August 25, 2026 | Category: Lifestyle</div>
+    <h1>Brixton: Build the Week Around One Jacket</h1>
+    <div class="article-body">
+        <p>The Brixton range is small enough that the shopping problem is not choice but order. There is one serious jacket at 139 dollars, a technical shirt at 79, a flannel and a fleece at 89 each, a handful of tops between 30 and 45, and three caps spread from 30 to 65. Bought at random that is a pile. Bought in the right order it is a week of outfits that share pieces. The difference is deciding which single item the rest of the wardrobe has to work with, and at this price spread the honest answer is the 76 Mechanics Jacket.</p>
+        <h2>One Jacket, Then Everything Else</h2>
+        <p>Start with the 76 Mechanics Jacket in Washed Navy at 139 dollars. It is the most expensive thing in the range and it is the piece that sets the palette: washed navy goes with off-white, sand, heather grey and the browns in the Journey line without arguing with any of them. Once that is fixed, every other purchase has a test to pass — does it work under or over the jacket? An item that fails that test may still be good, but it belongs to a different wardrobe and should wait.</p>
+        <h2>Three Builds, One Palette</h2>
+        <p>The table below is the whole range rearranged into three outfits. Each one is priced as listed on the site, and the point of the exercise is that the pieces cross over: the Crest II tee appears under both jackets, the Trails Waffle Knit works under all three, and the caps finish any of them.</p>
+        <table>
+            <thead><tr><th>Build</th><th>Pieces</th><th>Total</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Workday, cold start</td><td>76 Mechanics Jacket 139 + Crest II T-Shirt 30</td><td>169</td></tr>
+            <tr>
+            <td>Workday, layered</td><td>76 Mechanics Shirt 79 + Grade T-Shirt 30</td><td>109</td></tr>
+            <tr>
+            <td>Weekend, mild</td><td>Trademark Zip Flannel 89 + Trails Waffle Knit 45</td><td>134</td></tr>
+            <tr>
+            <td>Weekend, warmer</td><td>Journey Lightweight Shirt 79 + Straton T-Shirt 30</td><td>109</td></tr>
+            <tr>
+            <td>Cold morning</td><td>Bowery Arctic Stretch Fleece 89 + Belgrade Sweater 89</td><td>178</td></tr>
+            <tr>
+            <td>Finish</td><td>Century Barrel Snap Cap 65, or a 30 dollar cap</td><td>30 to 65</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/92abXanE36Vbkg0KxJBFg0_aY3ousNPwpH8DcdG_aY6AYsvEaJAAMJAJzZJABoRB3HAUDmnJWmrRbzMXrCYjOdVCU0mZ23qZvrjT8J_afW8rA_c_c?url=https%3A%2F%2Fwww.brixton.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Brixton</a>.</p>
+        <p>Two of those builds clear the 150 dollar free-gift threshold on their own, which is worth knowing before you start adding items to reach it. The threshold is a reason to buy the build you wanted, not a reason to invent a fourth outfit out of things you were not going to wear.</p>
+        <h2>The Mechanics Line Is the Backbone</h2>
+        <p>The 76 Mechanics Shirt at 79 dollars, in Navy with an Off White Hickory stripe, is the piece that makes the jacket look deliberate rather than thrown on. Worn under the jacket it gives the same washed navy a stripe to sit against; worn alone it is a shirt that reads as workwear without costume. The mistake is treating it as a substitute for the jacket — it is not warm enough to be the outer layer in a cold month, and the two together are the reason the line exists. If the budget only covers one, buy the jacket and take the shirt next season.</p>
+        <h2>Hats Are a Fit Problem, Not a Style Problem</h2>
+        <p>Three caps, three prices: Wish Me Luck at 30, Horsepower at 35, Century Barrel at 65. The site separates brimmed hats from the snapbacks for a reason — the brim is the part that either suits your head or does not, and no amount of correct branding fixes a brim that sits wrong. If you have never worn a flat-brimmed cap, the 65 dollar Century Barrel is an expensive place to find out. Start with the 30 dollar cap in a colour that already exists in your wardrobe, and only move up once you know the shape works.</p>
+        <h2>Four Tops, Three of Them the Same Price</h2>
+        <p>Crest II at 30 in Java, Straton at 30 in White, Grade at 30 in Navy, and Woodburn at 35 with a tailored pocket in Navy. Three of them cost the same, which makes the choice a question of what your drawer is missing rather than what you can afford. Most people own too many white tees and too few in a warm brown, so the Java Crest II is usually the more useful 30 dollars. The Woodburn's pocket is the only real design difference in the group; if you already have plain tees you like, that pocket is the reason to spend the extra five.</p>
+        <h2>What to Leave on the Page</h2>
+        <p>Skip the duplicate: a second flannel when the Trademark Zip Flannel at 89 already covers the grey layer, a second fleece when the Bowery Arctic Stretch Fleece at 89 does the same job in a different colour, and any cap bought to match a piece you have not worn yet. Skip the sale-driven add-on too — adding a 30 dollar tee to reach a threshold turns a considered 109 dollar build into a 139 dollar one you did not plan, and the free gift is rarely worth the difference.</p>
+        <ul>
+            <li>Fix the palette with the 76 Mechanics Jacket before anything else.</li>
+            <li>Check each item against the jacket: under it, over it, or not at all.</li>
+            <li>Let one build clear the 150 dollar threshold rather than adding filler.</li>
+            <li>Buy the cheapest cap first and move up only if the brim works.</li>
+            <li>Buy the tee colour your drawer actually lacks, not the third white one.</li>
+        </ul>
+        <blockquote><p>Buy the jacket that works five days a week, and let the rest of the wardrobe pass its test.</p></blockquote>
+        <h2>The Order to Buy In</h2>
+        <p>Jacket first at 139, then the shirt at 79 if you want the layered version, then one top at 30, then a cap at 30, and only then the fleece or the flannel for the colder half of the year. Done in that order, every purchase works with the ones before it, and nothing sits in a drawer waiting for the piece that would have made it usable.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/92abXanE36Vbkg0KxJBFg0_aY3ousNPwpH8DcdG_aY6AYsvEaJAAMJAJzZJABoRB3HAUDmnJWmrRbzMXrCYjOdVCU0mZ23qZvrjT8J_afW8rA_c_c?url=https%3A%2F%2Fwww.brixton.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Brixton</a></p>
+        </div>
+        <p>All prices above are the dollars listed on the site at the time of writing; colours, sizes and stock change, and the free-gift threshold and its terms are set out on the offer page, so confirm both before you check out.</p>
+        <p style="font-size:13px;color:#888;">Brixton 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/92abXanE36Vbkg0KxJBFg0_aY3ousNPwpH8DcdG_aY6AYsvEaJAAMJAJzZJABoRB3HAUDmnJWmrRbzMXrCYjOdVCU0mZ23qZvrjT8J_afW8rA_c_c?url=https%3A%2F%2Fwww.brixton.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

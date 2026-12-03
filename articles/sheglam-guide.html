@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHEGLAM: Choose the Finish First, Then the Shade | DailyPicks</title>
+    <meta name="description" content="A finish-first way through SHEGLAM: two blur primers, two powders, three lip textures and the shades that suit them, with prices read from the page.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: November 2, 2026 | Category: Beauty</div>
+    <h1>SHEGLAM: Choose the Finish First, Then the Shade</h1>
+    <div class="article-body">
+        <p>The SHEGLAM shelf is organised by product type, which is the wrong order for anyone buying it. The whole list runs from $4.49 to $12.39, so almost nothing here is an expensive mistake — which is exactly why people make several. The question that decides whether a product gets used is not which category it sits in. It is what you want the face to look like at the end of the day.</p>
+        <h2>Finish Is the Decision; Shade Is the Setting</h2>
+        <p>Matte, blur, glow. Pick one and the list collapses. A matte finish hides texture but photographs flat under flash. A blur finish softens without deadening the skin. A glow finish moves light and shows every bit of texture underneath it. Most disappointing beauty buys are a finish mismatch rather than a shade mismatch: the buyer wanted blur and bought glow, or wanted glow and bought a mattifying powder because the powder was cheaper.</p>
+        <p>Once the finish is settled, the shade is a smaller decision than it looks. SHEGLAM puts the shade in the product title — Powdered Sugar, Pinky Promise, Lilac Luster, Guava Glow, Taro, Eros — so you are reading it on the label instead of hunting a separate chart. Read the name, look at the swatch, then decide. What the name cannot tell you is how the shade reads on your skin, and no page can.</p>
+        <h2>Two Primers, Two Different Faces</h2>
+        <p><strong>Camera On Smooth & Blur Primer</strong> is $8.09. <strong>Good Grip Ultra-Blur Primer</strong> is $12.39. The names describe the job: one is a smoothing blur, the other is a grip-and-blur that is meant to keep makeup in place longer. If your base slides by mid-afternoon, the $12.39 primer is doing the work you are currently missing. If the problem is texture and visible pores rather than wear time, the cheaper one covers it and the difference stays in your pocket.</p>
+        <p>Do not buy both on a first order. They solve overlapping problems, and layering two blur primers is a reliable way to make base makeup pill. Choose the problem you actually have, not the list of benefits.</p>
+        <h2>The Base Rests on Powder, and There Are Two Formats</h2>
+        <p>Powder is where a finish is either protected or ruined. <strong>Camera On Blurring Setting Powder Balm</strong> at $12.39 is the pressed, balm-textured option, and <strong>Insta-Ready Face & Under Eye Setting Powder Duo</strong> in Taro at $7.99 splits the job in two, with a smaller side for under the eye. If you set the whole face, the balm is the simpler buy. If the only place you powder is under the eye and down the t-zone, the duo is the one that matches how you actually work.</p>
+        <table>
+            <thead><tr><th>What you want</th><th>Which product</th><th>Price on the page</th><th>When it is the wrong buy</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Texture softened and makeup held in place</td><td>Good Grip Ultra-Blur Primer</td><td>$12.39</td><td>If your base already lasts a full day</td></tr>
+            <tr>
+            <td>Pores blurred at the lowest price</td><td>Camera On Smooth & Blur Primer</td><td>$8.09</td><td>If makeup slides by mid-afternoon</td></tr>
+            <tr>
+            <td>A base that stops shining</td><td>Matte Fresh Setting Spray</td><td>$5.69</td><td>If the finish you want is glow</td></tr>
+            <tr>
+            <td>Powder without a cakey edge</td><td>Camera On Blurring Setting Powder Balm</td><td>$12.39</td><td>If you already own a loose powder you like</td></tr>
+            <tr>
+            <td>Under-eye set and t-zone set</td><td>Insta-Ready Face & Under Eye Setting Powder Duo, Taro</td><td>$7.99</td><td>If you powder the whole face evenly</td></tr>
+            <tr>
+            <td>Highlight that reads as skin</td><td>Glowchi Bouncy Highlighter, Powdered Sugar</td><td>$6.99</td><td>If you want a wet-look shine</td></tr>
+            <tr>
+            <td>Glow on shoulders and collarbone</td><td>Sunlit Silk Highlighting Body Oil, Eros</td><td>$6.99</td><td>On the face</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/6baamek8p8LxKroKdzedz_bFuCArzYz513hlspm0KljEfgTMfATvnMSnHFxRNm83U4eIMjh0qrjLs_bvH9UnzJjoDbBh1beF0kqGTdBaIAbA_c_c?url=https%3A%2F%2Fwww.sheglam.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop SHEGLAM</a>.</p>
+        <p>The right-hand column is where most of the money is lost. Every product in the table is under $13, so the cost of a wrong finish is not the price — it is the six months it sits in a drawer while you buy the right thing anyway.</p>
+        <h2>Lips: Three Textures, Three Jobs</h2>
+        <p>The lip side is organised by texture, and texture decides wear. <strong>Hydra Jelly Pocket Lip Jam</strong> in Guava Glow is $4.49 — a sheer jelly, comfortable, and gone after a coffee. <strong>Crystal Jelly Glaze Stick</strong> in Lilac Luster is $7.99 — a glaze stick with more colour and more shine, still not a long-wear formula. <strong>Fall In Line Peel Off Lip Liner Stain</strong> in Pinky Promise is $4.69 — a stain, which is the one that survives a meal and also the one that is hardest to correct if the shade is wrong.</p>
+        <p>So the order is simple. If you want colour that stays, buy the stain and accept that it sets. If you want comfort and shine, buy the jelly and accept that it moves. Buying both in order to layer them is a two-step routine most people perform once, on a Saturday, and then abandon.</p>
+        <h2>Eyes: One Black Liner Is Enough</h2>
+        <p><strong>Glide Control Liquid Eyeliner</strong> in Matte Black is $6.99 and <strong>Pro Precision Waterproof Liquid Eyeliner</strong> in Black is $5.69. The waterproof one is both cheaper and more forgiving on a hot day; the matte one is the better pick if you draw a soft line and want it to read like shadow rather than ink. <strong>Lashlighter Up & Out Mascara</strong> at $10.69 is the most expensive single item in this guide, and the one where the brush shape, not the shade, is the decision.</p>
+        <h2>The Cheap Items That Earn Their Place</h2>
+        <p>Under $8 is where the range is strongest, because a mistake costs less than lunch. The setting spray at $5.69, the jelly lip jam at $4.49 and the highlighter at $6.99 are all things you will finish rather than abandon. The body oil at $6.99 is a genuinely different product from a face highlighter — it belongs on shoulders and collarbone, not on the face — so it earns a place if you wear straps or open necks, and does not replace the highlighter.</p>
+        <h2>What to Skip, and Why</h2>
+        <ul>
+            <li>Two blur primers in one order. They overlap, and layering them pills.</li>
+            <li>A peel-off lip stain as your first lip product. It sets, and correction is not easy.</li>
+            <li>A powder balm bought before you know whether you prefer pressed or loose. The format is the decision.</li>
+            <li>A face highlighter and a body oil in the same haul. One is for the face, the other for the shoulders.</li>
+            <li>A shade chosen from a name alone. Pinky Promise and Guava Glow are not the same pink.</li>
+            <li>A full routine at once. Buy the base, use it for a week, then fill the gap you actually found.</li>
+        </ul>
+        <blockquote><p>A $4.49 lip jam tells you more about what you like than a full set does — as long as you buy it to test a texture rather than to fill a shelf.</p></blockquote>
+        <h2>The Order That Works</h2>
+        <p>Primer, then one powder in the format you will really use, then one lip in the texture you will really wear. Eyes and extras come after, once you know what the base does on your face at four in the afternoon. Prices, shipping and availability are tailored to your location, as the site itself says, and sale prices move, so the figure that counts is the one on the product page the day you order.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/6baamek8p8LxKroKdzedz_bFuCArzYz513hlspm0KljEfgTMfATvnMSnHFxRNm83U4eIMjh0qrjLs_bvH9UnzJjoDbBh1beF0kqGTdBaIAbA_c_c?url=https%3A%2F%2Fwww.sheglam.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop SHEGLAM</a></p>
+        </div>
+        <p>Finish first, shade second, price last. Those three decisions carry the whole SHEGLAM range, and none of them requires a full cart to get right.</p>
+        <p style="font-size:13px;color:#888;">SHEGLAM 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/6baamek8p8LxKroKdzedz_bFuCArzYz513hlspm0KljEfgTMfATvnMSnHFxRNm83U4eIMjh0qrjLs_bvH9UnzJjoDbBh1beF0kqGTdBaIAbA_c_c?url=https%3A%2F%2Fwww.sheglam.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

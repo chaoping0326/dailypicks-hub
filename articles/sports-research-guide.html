@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Research: Read the Dose Before You Stack | DailyPicks</title>
+    <meta name="description" content="How to choose Sports Research supplements by ingredient and dose, avoid stacking the same nutrient twice, and use the label instead of the front of the bottle.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --charcoal: #1C1F23;
+            --charcoal-mid: #2A2D33;
+            --olive: #5B7A3A;
+            --olive-light: #7A9F52;
+            --olive-pale: #E8F0E0;
+            --sand: #F5F1EB;
+            --sand-deep: #EAE3D8;
+            --white: #FFFFFF;
+            --warm-gray: #6B7280;
+            --text: #3F3F46;
+            --line: #DDD8CE;
+            --shadow: 0 6px 20px rgba(28,31,35,0.08);
+            --shadow-lg: 0 12px 36px rgba(28,31,35,0.14);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        h1,h2,h3,h4 {
+            font-family: 'Libre Baskerville', serif;
+            color: var(--charcoal);
+            font-weight: 700;
+        }
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(245,241,235,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+        }
+        .logo {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 22px;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .logo span {
+            color: var(--olive);
+        }
+        .nav-links a {
+            color: var(--warm-gray);
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--olive);
+        }
+
+        /* Hero */
+        .hero {
+            background: var(--charcoal);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -40px;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.12) 0%, transparent 70%);
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: 80px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(91,122,58,0.08) 0%, transparent 70%);
+        }
+        .hero-inner {
+            height: 82vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(91,122,58,0.2);
+            color: var(--olive-light);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            padding: 7px 18px;
+            border-radius: 6px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(91,122,58,0.25);
+        }
+        .hero h1 {
+            font-size: 48px;
+            max-width: 680px;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .hero h1 em {
+            color: var(--olive-light);
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #9CA3AF;
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 16px;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .btn-olive {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(91,122,58,0.3);
+        }
+        .btn-olive:hover {
+            background: var(--olive-light);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(91,122,58,0.35);
+        }
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.25);
+            color: #fff;
+            background: transparent;
+        }
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.06);
+            border-color: rgba(255,255,255,0.4);
+            transform: translateY(-3px);
+        }
+
+        /* Section */
+        section {
+            padding: 100px 0;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+        .section-head p {
+            color: var(--warm-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* About */
+        .about-text {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 17px;
+            color: var(--warm-gray);
+        }
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        /* Categories */
+        .cats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .cat-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 42px 22px;
+            text-align: center;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        .cat-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+        }
+        .cat-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 16px;
+            background: var(--olive-pale);
+            color: var(--olive);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+        }
+        .cat-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cat-card p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Posts */
+        .posts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+        .post-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .post-card:hover {
+            border-color: var(--olive);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .post-img {
+            height: 185px;
+            background: linear-gradient(135deg, var(--olive-pale), #D4E8C4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--olive);
+            font-family: 'Libre Baskerville', serif;
+            font-size: 40px;
+        }
+        .post-content {
+            padding: 22px;
+        }
+        .post-date {
+            font-size: 13px;
+            color: var(--olive);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .post-title {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+        .post-title a {
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+        .post-title a:hover {
+            color: var(--olive);
+        }
+        .post-desc {
+            color: var(--warm-gray);
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+        .read-more {
+            color: var(--olive);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .read-more:hover {
+            color: var(--charcoal);
+        }
+
+        /* Trust */
+        .trust-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 32px 16px;
+        }
+        .trust-item h4 {
+            color: var(--olive);
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+        .trust-item p {
+            color: var(--warm-gray);
+            font-size: 14px;
+        }
+
+        /* Subscribe */
+        .subscribe-box {
+            background: var(--charcoal);
+            padding: 56px 40px;
+            text-align: center;
+            border-radius: 14px;
+            box-shadow: var(--shadow-lg);
+        }
+        .subscribe-box h3 {
+            color: #fff;
+            font-size: 27px;
+            margin-bottom: 14px;
+        }
+        .subscribe-box p {
+            color: #9CA3AF;
+            margin-bottom: 26px;
+        }
+        .sub-form {
+            display: flex;
+            max-width: 480px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .sub-form input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 12px 16px;
+            font-size: 15px;
+            color: var(--charcoal);
+            background: transparent;
+        }
+        .sub-form button {
+            padding: 12px 24px;
+            background: var(--olive);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .sub-form button:hover {
+            background: var(--olive-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            padding: 60px 0 30px;
+            margin-top: 100px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .footer-col h4 {
+            color: #fff;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+        .footer-col p {
+            color: #8A8F96;
+            font-size: 14px;
+        }
+        .footer-col a {
+            display: block;
+            color: #8A8F96;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .footer-col a:hover {
+            color: var(--olive-light);
+        }
+        .copyright {
+            text-align: center;
+            color: #5A5F66;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media(max-width: 992px) {
+            .cats-grid, .trust-row { grid-template-columns: repeat(2,1fr); }
+            .posts-grid { grid-template-columns: repeat(2,1fr); }
+            .footer-grid { grid-template-columns: repeat(2,1fr); }
+            .hero h1 { font-size: 36px; }
+        }
+        @media(max-width: 640px) {
+            .cats-grid, .trust-row, .posts-grid, .footer-grid { grid-template-columns: 1fr; }
+            .btn-group { flex-direction: column; }
+            .nav-links { display: none; }
+            .sub-form { flex-direction: column; border-radius: 12px; gap: 8px; background: transparent; }
+            .sub-form button { width: 100%; }
+        }
+    </style>
+
+    <style>
+        .article-wrap { max-width: 820px; margin: 56px auto 80px; }
+        .article-wrap .post-meta { font-size: 14px; color: var(--warm-gray); margin-bottom: 14px; }
+        .article-wrap h1 { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1.2; color: var(--charcoal); margin-bottom: 26px; }
+        .article-body p { font-size: 17px; line-height: 1.85; color: var(--text); margin-bottom: 20px; }
+        .article-body h2 { font-family: 'Playfair Display', serif; font-size: 27px; color: var(--charcoal); margin: 40px 0 14px; }
+        .article-body h3 { font-size: 20px; color: var(--charcoal); margin: 28px 0 12px; }
+        .article-body ul, .article-body ol { margin: 0 0 22px 22px; color: var(--text); }
+        .article-body li { margin-bottom: 9px; line-height: 1.75; }
+        .article-body strong { color: var(--charcoal); }
+        .article-body a { color: var(--olive); }
+        .article-body table { width: 100%; border-collapse: collapse; margin: 26px 0; font-size: 15px; }
+        .article-body th { text-align: left; background: var(--olive-pale); color: var(--charcoal); padding: 10px 12px; border-bottom: 2px solid var(--olive); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+        .article-body td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+        .article-body blockquote { border-left: 3px solid var(--olive); background: var(--sand); padding: 20px 24px; margin: 28px 0; font-size: 17px; color: var(--charcoal); }
+        .article-body blockquote p { margin: 0; }
+        .cta-box { background: var(--sand); border: 1px solid var(--line); border-radius: 8px; padding: 30px; text-align: center; margin: 34px 0 10px; }
+        .cta-box p { margin: 0; }
+        .btn-olive { display: inline-block; background: var(--olive); color: #fff; padding: 13px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; }
+        .btn-olive:hover { background: var(--olive-light); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">Daily<span>Picks</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Buying Guides</a>
+                <a href="../index.html#about">About Us</a>
+                <a href="../index.html#privacy">Privacy Policy</a>
+            </nav>
+        </div>
+    </header><main class="container article-wrap">
+    <div class="post-meta">Published: April 13, 2026 | Category: Supplements</div>
+    <h1>Sports Research: Read the Dose Before You Stack</h1>
+    <div class="article-body">
+        <p>A supplement shelf is not a menu, and the most expensive mistake on it is not buying too little — it is buying the same ingredient three times. Magnesium in a sleep formula, magnesium in a multivitamin and magnesium in a stand-alone capsule is one nutrient taken at triple the intended dose, and nothing on the front of any of those bottles warns you. The ingredient list and the supplement facts panel are where the decision is actually made, and a bottle with six ingredients can be harder to place correctly than one with a single ingredient.</p>
+        <h2>Three Numbers, and Only One of Them Is Big</h2>
+        <p>Read every label for three things before anything else: the weight of the compound, the serving size, and the number of servings in the bottle. The large number in the middle of the panel is usually the compound weight, not the amount of the active nutrient you get, and those two can differ by a wide margin. The serving size tells you whether one capsule or three is the dose, which changes the cost per day far more than the shelf price does. And the serving count tells you how long the bottle lasts, which is the only honest way to compare two products at two prices. A cheap bottle that is a thirty-day supply at three capsules a day is not cheap.</p>
+        <h2>Compound Weight vs What You Actually Get</h2>
+        <p>Minerals travel attached to something, and the something has weight. The site's own description of its <strong>Magnesium Glycinate</strong> makes the point precisely: <strong>one 160 mg serving</strong> of a <strong>highly bioavailable chelated material</strong>, offered as daily support towards your wellness goals. That is a chelated mineral, meaning the magnesium is bound to an amino acid — glycine here — rather than sitting as an oxide or a citrate. When you compare it with another magnesium product, compare the elemental amount on the panel and the form it is in, not the number printed in the product name. Two bottles labelled magnesium can be delivering quite different amounts of magnesium.</p>
+        <h2>Chelated, and Why the Word Costs More</h2>
+        <p>Chelated forms cost more to make, which is why they cost more to buy, and the reason to pay is tolerability rather than potency. Oxide forms are cheap and carry a lot of elemental mineral per gram but are the ones most often associated with digestive complaint; glycinate is chosen by people who want a daily mineral they can take without that trade. The practical test is not which form is strongest on paper, it is which one you will keep taking in week three. A form you abandon is worth nothing, whatever the panel says about bioavailability.</p>
+        <h2>The Duplicate Problem, Which Is the Real Risk</h2>
+        <p>Stacking is where careful shoppers go wrong, because each bottle is reasonable on its own. Add up every ingredient across everything you take in a day before you add a fourth product: magnesium from a stand-alone, from a sleep blend and from a general wellness powder is one total, and it can quietly pass what you intended. The same applies to zinc, to vitamin B6, to caffeine, and to anything sold as a blend with a proprietary panel that lists ingredients without amounts. If a label will not tell you how much of an ingredient is in it, you cannot know whether you are doubling it, and that is a reason to leave it on the shelf rather than a reason to trust it.</p>
+        <h2>What to Check, by Job</h2>
+        <table>
+            <thead><tr><th>What you are shopping for</th><th>Read on the label</th><th>Good sign</th><th>Duplicate risk</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>A daily mineral</td><td>Elemental amount and the form (oxide, citrate, glycinate)</td><td>A named chelated form and a stated elemental dose</td><td>Also present in a multivitamin or sleep blend</td></tr>
+            <tr>
+            <td>Sleep support</td><td>Every ingredient, with amounts, not a proprietary blend</td><td>One or two named ingredients at stated doses</td><td>Magnesium or glycine already taken elsewhere</td></tr>
+            <tr>
+            <td>Recovery and training</td><td>Serving size and servings per bottle</td><td>Cost per day, not cost per bottle</td><td>Caffeine already taken on the same day</td></tr>
+            <tr>
+            <td>General wellness</td><td>The full panel, including "other ingredients"</td><td>A short list you can pronounce</td><td>Overlap with two other bottles</td></tr>
+            <tr>
+            <td>Anything new</td><td>Directions and warnings on the back panel</td><td>A stated upper limit and a clear serving</td><td>Starting three new products in one week</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/ebfeY1U7nogumq96D_aOELy74hpfTTvbLKq_bbd8ox_bJ9z57NLzKoQzi9UCvSMx4Ck_bqyfXjjlnsmHSI_ag_bDtN4T2kdspZ9vUjODsdK9MOEg_c_c?url=https%3A%2F%2Fwww.sportsresearch.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sports Research</a>.</p>
+        <h2>How the Range Is Organised</h2>
+        <p>The site frames the catalogue two ways, and both are useful for narrowing it. "Find what fits your routine. Every product held to the same standard" says the range is arranged by routine slot rather than by marketing claim — a morning item, a training item, a night item — so start from the slot you are actually missing rather than from the ingredient you read about. "Wellness Essentials for the Sport of Life" and the line "Everything. On purpose." say the opposite of a mega-dose philosophy: single, purposeful products, which is exactly what makes the duplicate check possible. A range of single-ingredient products is easy to audit. A range of blends is not.</p>
+        <h2>Build the Routine in This Order</h2>
+        <ul>
+            <li>Write down everything you already take, with the amount of each active ingredient per day.</li>
+            <li>Fill the one slot that is genuinely empty — usually sleep or recovery — before adding anything else.</li>
+            <li>Choose the form you will tolerate daily, not the one with the largest number on the front.</li>
+            <li>Count servings per bottle to get cost per day, and compare products on that figure only.</li>
+            <li>Add one product at a time, and give it several weeks before judging it.</li>
+            <li>Ask a clinician or pharmacist about totals if you take medication or are already at an upper limit.</li>
+        </ul>
+        <blockquote><p>The question is never how many bottles you own. It is how much of each ingredient you take in a day, and whether two of those bottles are answering the same question.</p></blockquote>
+        <h2>Free Shipping at $50, and Where Not to Spend It</h2>
+        <p>Shipping is free on orders over <strong>$50</strong>, and shipping and promotions are calculated at checkout. A two-bottle order usually clears that line, which is convenient — and also the mechanism by which people end up with a third product they did not plan. If you are close to the threshold, the right filler is a second bottle of something you already take and have nearly finished, not a new ingredient. Buying a duplicate to save postage is the only version of the duplicate problem that costs money twice.</p>
+        <h2>What Not to Stack</h2>
+        <p>Do not run two products with the same mineral in them at the same time, however different the labels look. Do not buy a blend you cannot audit for amounts, and do not buy a second sleep product while the first is still being tested. Do not start three new items in one week, because if something disagrees with you, you will not know which one it was. And do not treat a bigger dose as a faster result — with minerals, the daily amount you can tolerate over months beats the amount you can tolerate once.</p>
+        <div class="cta-box">
+            <p><a class="btn-olive" href="https://app.partnermatic.com/track/ebfeY1U7nogumq96D_aOELy74hpfTTvbLKq_bbd8ox_bJ9z57NLzKoQzi9UCvSMx4Ck_bqyfXjjlnsmHSI_ag_bDtN4T2kdspZ9vUjODsdK9MOEg_c_c?url=https%3A%2F%2Fwww.sportsresearch.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sports Research</a></p>
+        </div>
+        <p>Amounts, forms and per-serving figures above follow the labels shown on the site at the time of writing; check the current panel and directions on the bottle you receive, confirm the shipping threshold at checkout, and take advice from a clinician before combining supplements.</p>
+        <p style="font-size:13px;color:#888;">Sports Research 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/ebfeY1U7nogumq96D_aOELy74hpfTTvbLKq_bbd8ox_bJ9z57NLzKoQzi9UCvSMx4Ck_bqyfXjjlnsmHSI_ag_bDtN4T2kdspZ9vUjODsdK9MOEg_c_c?url=https%3A%2F%2Fwww.sportsresearch.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>DailyPicks</h4>
+                    <p>Independent review site helping everyday shoppers make informed decisions. Real testing, honest opinions, zero sponsored bias.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <a href="#">Kitchen & Cooking</a>
+                    <a href="#">Pet Supplies</a>
+                    <a href="#">Wellness & Care</a>
+                    <a href="#">Home & Garden</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="#">Home</a>
+                    <a href="../index.html#guides">All Buying Guides</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Affiliate Disclosure</a>
+                    <a href="#">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 DailyPicks. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
